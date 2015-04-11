@@ -3,18 +3,18 @@ Platforms and protocols
 
 Index:
 
-[Bitcoin](#Bitcoin)  
-[Bitmessage](#Bitmessage)  
-[BitShares](#BitShares)  
-[Counterparty](#Counterparty)  
-[Ethereum](#Ethereum)  
-[IPFS](#IPFS)  
-[MaidSafe](#MaidSafe)  
-[Namecoin](#Namecoin)  
-[NXT](#NXT)  
-[Omni](#Omni/Mastercoin)  
-[Ripple](#Ripple)  
-[Storj](#Storj)  
+[Bitcoin](#bitcoin)  
+[Bitmessage](#bitmessage)  
+[BitShares](#bitshares)  
+[Counterparty](#counterparty)  
+[Ethereum](#ethereum)  
+[IPFS](#ipfs)  
+[MaidSafe](#maidsafe)  
+[Namecoin](#namecoin)  
+[NXT](#nxt)  
+[Omni](#omnimastercoin)  
+[Ripple](#ripple)  
+[Storj](#storj)  
 
 
 Bitcoin
