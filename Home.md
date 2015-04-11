@@ -1,0 +1,7 @@
+Blockchain programming resources
+================================
+*Links to online resources about cryptocurrency and decentralized application development*
+
+Contributions are welcome - if you know something that belongs here, feel free to add it. Please try to respect the overall structure of the documents when you edit them.
+
+All content on this wiki is licensed under Creative Commons [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) attribution license. That means you are free to use, share, copy and build upon the texts, and distribute them in any medium or format. For the attribution, just include a link to this wiki - https://github.com/digital-dreamer/blockchain-programming/wiki
