@@ -90,7 +90,7 @@ A peer to peer polymorphic digital asset exchange.
 
 [BitShares Wiki](http://wiki.bitshares.org/index.php/Main_Page)  
 [BitShares repository on GitHub](https://github.com/BitShares/bitshares)  
-[Whitepaper](http://docs.bitshares.org/)
+[Whitepaper](http://docs.bitshares.org/)  
 [BitShares SubReddit](https://www.reddit.com/r/BitShares/)  
 [Facebook page](https://www.facebook.com/officialbitshares)  
 [Twitter channel](https://twitter.com/_bitshares)  
@@ -264,8 +264,8 @@ Follow [this guide](http://nxt.org/get-started/) to set up everything you'll nee
 
 ### Resources: ###
 
-[Official website](http://nxt.org/)
-[NXT SubReddit](https://www.reddit.com/r/nxt)
+[Official website](http://nxt.org/)  
+[NXT SubReddit](https://www.reddit.com/r/nxt)  
 
 
 Omni/Mastercoin
@@ -279,7 +279,7 @@ A protocol for Decentralized Trading on Bitcoin.
 
 ### Quick reference: ###
 
-[Omniwallet API](https://github.com/mastercoin-MSC/omniwallet#read-api-http-get)
+[Omniwallet API](https://github.com/mastercoin-MSC/omniwallet#read-api-http-get)  
 [Master Core API documentation](https://github.com/mastercoin-MSC/mastercore/blob/mscore-0.0.8/doc/apidocumentation.md)  
 
 ### Resources: ###
