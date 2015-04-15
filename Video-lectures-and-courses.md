@@ -1,0 +1,42 @@
+Video lectures and courses
+==========================
+
+Decentralized applications:
+---------------------------
+
+[Blockchain University](https://www.youtube.com/channel/UCJ5uHx90mZGlK0lC-GSmtzw)  
+A class course for serious blockchain developers in the Bay Area, uploads many lectures to Youtube.
+
+[EtherCasts](https://www.youtube.com/channel/UCruzgbuOs-7X9BINIGPAsrQ)  
+Lectures and other videos from the Ethereum project.
+
+[Andreas Olofsson](https://www.youtube.com/channel/UCJZbOGtzSUPwwpQ7yW8f8wQ/playlists)  
+Includes tutorials for Solidity and DApp development.
+
+[DApp programming](https://www.youtube.com/playlist?list=PLe9AlNDGZKvBWrkf-tKgEJsu2Y_vrBgwv)  
+A playlist of some practical Ethereum programming videos.
+
+Bitcoin and cryptocurrencies:
+-----------------------------
+
+[Bitcoin and Cryptocurrency Technologies Online Course](https://www.youtube.com/channel/UCNcSSleedtfyDuhBvOQzFzQ) by Princeton University  
+Topics: How does Bitcoin work? What makes Bitcoin different? How secure are your Bitcoins? How anonymous are Bitcoin users? What determines the price of Bitcoins? Can cryptocurrencies be regulated? What might the future hold?
+
+[Presentations and Lectures on Bitcoin](https://www.youtube.com/playlist?list=PL2ycuHqycO5cwfuZqz-4rN8TTZ3x5nJjO)  
+A playlist by CoinReel
+
+[Bitcoin Lectures](https://www.youtube.com/channel/UC5nVX9C2vM1dFg0BvatKEOg)  
+Bitcoin lectures from experts speaking at meetups and conferences (mostly in Switzerland).
+
+Cryptography:
+-------------
+
+[Introduction to Cryptography](https://www.coursera.org/course/crypto) by Stanford University    
+Learn about the inner workings of cryptographic primitives and protocols and how to apply this knowledge in real-world applications. If you want to watch the lectures without joining the course, you can [find them here](https://class.coursera.org/crypto-preview/lecture).
+
+[Crypto II](https://www.coursera.org/course/crypto2) by Stanford University  
+
+P2P networks:
+-------------
+
+[P2P Networks and Applications](https://www.youtube.com/playlist?list=PL435B8B43CC7D2F89) by University Paderborn
