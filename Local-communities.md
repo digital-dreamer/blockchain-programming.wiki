@@ -1,7 +1,7 @@
 Local communities
 =================
 
-This may help you find people with similar interests in your area. Find your country and see if there are links to groups located near the place where you live. The data comes mainly from the [List of hackerspaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces), [Ethereum meetups](http://ethereum.meetup.com/all/) and [Bitcoin meetups](http://bitcoin.meetup.com/all/). Feel free to add you own links or fix an error if you see one.
+This may help you find people with similar interests in your area. Find your country and see if there are links to groups located near the place where you live. The data comes mainly from the [List of hackerspaces](https://wiki.hackerspaces.org/List_of_Hacker_Spaces), [Ethereum meetups](http://ethereum.meetup.com/all/) and [Bitcoin meetups](http://bitcoin.meetup.com/all/). Feel free to add your own links or fix an error if you see one.
 
 **Index:**
 
