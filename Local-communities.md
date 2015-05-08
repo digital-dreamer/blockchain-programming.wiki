@@ -71,6 +71,7 @@ This may help you find people with similar interests in your area. Find your cou
   * [Poland](#poland)
   * [Portugal](#portugal)
   * [Romania](#romania)
+  * [Russian Federation](#russian-federation)
   * [Serbia](#serbia)
   * [Slovakia](#slovakia)
   * [Slovenia](#slovenia)
@@ -90,6 +91,7 @@ This may help you find people with similar interests in your area. Find your cou
   * [Palestine](#palestine)
   * [Qatar](#qatar)
   * [Syria](#syria)
+  * [Turkey](#turkey)
   * [United Arab Emirates](#united-arab-emirates)
 * North America
   * [Canada](#canada)
