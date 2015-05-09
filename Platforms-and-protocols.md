@@ -8,6 +8,7 @@ Index:
 [BitShares](#bitshares)  
 [Counterparty](#counterparty)  
 [Ethereum](#ethereum)  
+[Eris Industries](#eris-industries)  
 [IPFS](#ipfs)  
 [MaidSafe](#maidsafe)  
 [Namecoin](#namecoin)  
@@ -162,7 +163,38 @@ Once you have Mix installed, take a look at [Mix IDE tutorial](https://github.co
 [Meetups](http://ethereum.meetup.com/)  
 [IRC Channel #ethereum](https://webchat.freenode.net/?channels=ethereum)
 
+Eris Industries
+---------------
 
+A company that released a set of ethereum-compatible open source tools that allow people to launch custom blockchains with more direct control over mining and privileges.
+
+### How to get started: ###
+
+See [Eris quick-start guide](https://www.reddit.com/r/erisindustries/comments/31qoxr/new_readers_an_eris_quickstart_guide/) for a quick introduction. The Eris tools can be easily installed through [Docker](https://www.docker.com/) using `docker pull eris/erisdb` and `docker pull eris/decerver`.
+
+You can then launch your own blockchain. The [eris:db tutorial page](https://erisdb.erisindustries.com/tutorials/) and this blog post called [How to Roll Your Own (Thelonious) Chain](https://eng.erisindustries.com/tutorials/2015/04/25/make-thelonious-chain/) explain how this is done. There is also this [decerver tutorial](https://erisserver.erisindustries.com/tutorials/) that shows how to run DApps on the new blockchain.
+
+The virtual machine is fully compatible with Ethereum, so you can write smart contracts in Solidity or one of the other supported programming languages. See the [Ethereum](#ethereum) section for smart contract programming tutorials.
+
+### Where to ask questions: ###
+
+[Official support on Freshdesk](https://eris.freshdesk.com/support/home)    
+[Official support email address](mailto:support@erisindustries.com)  
+[IRC Channel #erisindustries](https://webchat.freenode.net/?channels=erisindustries) on Freenode  
+
+### Quick reference: ###
+
+[Atë API Reference](https://erisserver.erisindustries.com/tutorials/) - Atë is the scripting component of decerver.  
+
+### Resources: ###
+
+[Homepage](https://erisindustries.com/)  
+[ErisIndustries SubReddit](https://www.reddit.com/r/erisindustries)  
+[GitHub repositories](https://github.com/eris-ltd)  
+[YouTube channel](https://www.youtube.com/c/erisindustries-ltd)  
+[Facebook page](https://www.facebook.com/erisindustries)  
+[Twitter channel](https://twitter.com/eris_ltd)  
+[Meetups](http://www.meetup.com/erisltd/)  
 
 IPFS
 ----
