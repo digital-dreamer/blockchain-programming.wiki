@@ -16,11 +16,11 @@ Includes tutorials for Solidity and DApp development.
 [DApp programming](https://www.youtube.com/playlist?list=PLe9AlNDGZKvBWrkf-tKgEJsu2Y_vrBgwv)  
 A playlist of some practical Ethereum programming videos.
 
-[World Bitcoin Network](https://www.youtube.com/channel/UCgo7FCCPuylVk4luP3JAgVw)  
-James D'Angelo: Bitcoin 101 Blackboard Series, "A beginner's guide to all things bitcoin"
-
 Bitcoin and cryptocurrencies:
 -----------------------------
+
+[World Bitcoin Network](https://www.youtube.com/channel/UCgo7FCCPuylVk4luP3JAgVw)  
+James D'Angelo: Bitcoin 101 Blackboard Series, "A beginner's guide to all things Bitcoin"
 
 [Bitcoin and Cryptocurrency Technologies Online Course](https://www.youtube.com/channel/UCNcSSleedtfyDuhBvOQzFzQ) by Princeton University  
 Topics: How does Bitcoin work? What makes Bitcoin different? How secure are your Bitcoins? How anonymous are Bitcoin users? What determines the price of Bitcoins? Can cryptocurrencies be regulated? What might the future hold?
