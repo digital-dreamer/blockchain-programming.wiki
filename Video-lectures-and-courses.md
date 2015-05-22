@@ -17,7 +17,6 @@ Includes tutorials for Solidity and DApp development.
 A playlist of some practical Ethereum programming videos.
 
 [World Bitcoin Network](https://www.youtube.com/channel/UCgo7FCCPuylVk4luP3JAgVw)
-
 James D'Angelo: Bitcoin 101 Blackboard Series, "A beginner's guide to all things bitcoin"
 
 Bitcoin and cryptocurrencies:
