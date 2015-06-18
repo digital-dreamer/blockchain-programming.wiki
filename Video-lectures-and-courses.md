@@ -16,6 +16,9 @@ Includes tutorials for Solidity and DApp development.
 [DApp programming](https://www.youtube.com/playlist?list=PLe9AlNDGZKvBWrkf-tKgEJsu2Y_vrBgwv)  
 A playlist of some practical Ethereum programming videos.
 
+[Ethereum Builders](https://www.youtube.com/channel/UCYlXQeVJ__t7T5kgHWhhiXQ)  
+Presentations and hangouts with developers working on the Ethereum platform.
+
 Bitcoin and cryptocurrencies:
 -----------------------------
 
@@ -24,6 +27,9 @@ James D'Angelo: Bitcoin 101 Blackboard Series, "A beginner's guide to all things
 
 [Bitcoin and Cryptocurrency Technologies Online Course](https://www.youtube.com/channel/UCNcSSleedtfyDuhBvOQzFzQ) by Princeton University  
 Topics: How does Bitcoin work? What makes Bitcoin different? How secure are your Bitcoins? How anonymous are Bitcoin users? What determines the price of Bitcoins? Can cryptocurrencies be regulated? What might the future hold?
+
+[Master Bitcoin](https://www.youtube.com/channel/UC6TfbkfsuVKjGhurTbtxr1g)  
+An introduction to the fundamentals of bitcoin / cryptocurrency.
 
 [Presentations and Lectures on Bitcoin](https://www.youtube.com/playlist?list=PL2ycuHqycO5cwfuZqz-4rN8TTZ3x5nJjO)  
 A playlist by CoinReel
@@ -38,6 +44,9 @@ Cryptography:
 Learn about the inner workings of cryptographic primitives and protocols and how to apply this knowledge in real-world applications. If you want to watch the lectures without joining the course, you can [find them here](https://class.coursera.org/crypto-preview/lecture).
 
 [Crypto II](https://www.coursera.org/course/crypto2) by Stanford University  
+
+[Introduction to Cryptography by Christof Paar](https://www.youtube.com/channel/UC1usFRN4LCMcfIV7UjHNuQg/videos) at Ruhr University Bochum, Germany  
+Here you can watch free videos of a two-semester course in applied cryptography. The 23 lectures give a fairly comprehensive introduction to modern applied crypto.
 
 P2P networks:
 -------------
