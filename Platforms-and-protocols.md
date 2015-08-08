@@ -137,13 +137,16 @@ A decentralized Web 3.0 publishing platform featuring stateful user-created digi
 
 ### How to get started: ###
 
-Clone and compile [cpp-ethereum](https://github.com/ethereum/cpp-ethereum), which contains Mix - the integrated development environment for Ethereum. Read the [build instructions](https://github.com/ethereum/cpp-ethereum/wiki) - there is a step-by-step compilation guide for [Ubuntu](https://github.com/ethereum/cpp-ethereum/wiki/Building-on-Ubuntu), [MacOS](https://github.com/ethereum/cpp-ethereum/wiki/Building-on-MacOS) and [Windows](https://github.com/ethereum/cpp-ethereum/wiki/Building-on-Windows).
+There is now a user friendly tutorial on the [official Ethereum website](https://www.ethereum.org/). It will guide you through the basics, from installing the software to run a node, to building smart contracts in Solidity and deploying them to the blockchain.
 
-Once you have Mix installed, take a look at [Mix IDE tutorial](https://github.com/ethereum/wiki/wiki/Mix:-The-DApp-IDE). It will show you how to write your first contract and run a simple app on a simulation of the Ethereum blockchain. Other useful tutorials: [Solidity tutorial](https://github.com/ethereum/wiki/wiki/Solidity-Tutorial), [Ethereum development tutorial](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial).
+For more information, see this free eBook called [Ethereum Frontier Guide](http://ethereum.gitbooks.io/frontier-guide/content/) - also available for download in [ePUB](https://www.gitbook.com/download/epub/book/ethereum/frontier-guide), [MOBI](https://www.gitbook.com/download/mobi/book/ethereum/frontier-guide) and [PDF](https://www.gitbook.com/download/pdf/book/ethereum/frontier-guide) formats.
 
 ### Where to ask questions: ###
 
 [Official Forum](https://forum.ethereum.org/)  
+[StackExchange](https://area51.stackexchange.com/proposals/89704/ethereum)  
+[Q&A on StackOverflow](http://stackoverflow.com/search?tab=newest&q=ethereum)  
+[IRC and Skype channels](https://forum.ethereum.org/discussion/1495/chat-with-the-ethereum-community-on-skype-and-irc)  
 
 ### Quick reference: ###
 
@@ -152,16 +155,26 @@ Once you have Mix installed, take a look at [Mix IDE tutorial](https://github.co
 
 ### Resources: ###
 
-[Ethereum Wiki](https://github.com/ethereum/wiki/wiki)  
 [Main site](https://www.ethereum.org)  
+[Frontier Guide](http://ethereum.gitbooks.io/frontier-guide/content/)  
+[Ethereum Wiki](https://github.com/ethereum/wiki/wiki)  
 [Developer-focused site](https://ethdev.com/)  
+[State of the DApps](http://dapps.ethercasts.com/) - a list of known Ethereum DApps under development  
+
+**Social media:**
+
 [Official Blog](http://blog.ethereum.org/)  
 [Ethereum SubReddit](https://www.reddit.com/r/ethereum/)  
 [YouTube channel](http://www.youtube.com/ethereumproject)  
 [Facebook page](https://www.facebook.com/ethereumproject)  
 [Google Plus](http://google.com/+EthereumOrgOfficial)  
 [Meetups](http://ethereum.meetup.com/)  
-[IRC Channel #ethereum](https://webchat.freenode.net/?channels=ethereum)
+
+**Online tools:**
+
+[Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
+[Block explorer on EtherApps](https://explorer.etherapps.info/) - view blocks and transactions in the blockchain  
+
 
 Eris Industries
 ---------------
