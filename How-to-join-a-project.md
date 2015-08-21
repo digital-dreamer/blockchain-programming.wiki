@@ -8,22 +8,22 @@ Even if you never tried programming before, don't worry, there are many other wa
 What you see on this page is just a tiny subset of the decentralization-enabling software currently under development. Nobody can keep track of all the projects. There is just too much happening in this space right now, and the amount of new stuff being announced seems to be accelerating.
 
 * Programming
-  * C
-  * C++
-  * C#
-  * CoffeeScript
-  * Go
-  * Java
-  * Javascript
-  * Objective-C
-  * PHP
-  * Python
-  * Scala
-* Translation
-* Documentation
-* Running a node
-* Testing
-* Sharing on social media
+  * [C](#programming---c)
+  * [C++](#programming---c-1)
+  * [C#](#programming---c-sharp)
+  * [CoffeeScript](#programming---coffeescript)
+  * [Go](#programming---go)
+  * [Java](#programming---java)
+  * [Javascript](#programming---javascript)
+  * [Objective-C](#programming---objective-c)
+  * [PHP](#programming---php)
+  * [Python](#programming---python)
+  * [Scala](#programming---scala)
+* [Translation](#translation)
+* [Documentation](#documentation)
+* [Running a node](#running-a-node)
+* [Testing](#testing-and-sharing-with-friends)
+* [Sharing on social media](#testing-and-sharing-with-friends)
 
 ### Programming - C
 
