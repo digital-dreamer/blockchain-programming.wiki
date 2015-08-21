@@ -9,6 +9,7 @@ Blockchain programming resources
 [Books](https://github.com/digital-dreamer/blockchain-programming/wiki/books)  
 [Magazines and news](https://github.com/digital-dreamer/blockchain-programming/wiki/Magazines-and-news)  
 [Local communities](https://github.com/digital-dreamer/blockchain-programming/wiki/Local-communities)  
+[How to join a project](https://github.com/digital-dreamer/blockchain-programming/wiki/How-to-join-a-project)
 
 Contributions are welcome - if you know something that belongs here, feel free to add it. Please try to respect the overall structure of the documents when you edit them.
 
