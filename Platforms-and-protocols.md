@@ -174,6 +174,7 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 
 [Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
 [Block explorer on EtherApps](https://explorer.etherapps.info/) - view blocks and transactions in the blockchain  
+[EtherCamp](http://frontier.ether.camp/) - advanced blockchain explorer, lets you see the inner workings of the decentralized virtual machine  
 
 
 Eris Industries
