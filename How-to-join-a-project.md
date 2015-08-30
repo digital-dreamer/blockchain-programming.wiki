@@ -72,6 +72,9 @@ What you see on this page is just a tiny subset of the decentralization-enabling
 
 [Blockname](https://github.com/telehash/blockname) - blockchain and DHT backed DNS cache  
 [Counterwallet](https://github.com/CounterpartyXCP/counterwallet) - Counterparty web wallet  
+[Datt - Decentralize all the things](https://github.com/dattnetwork/datt) - a social media application  
+[datt-node](https://github.com/dattnetwork/datt-node) - Javascript implementation of datt full node and light node  
+[Embark](https://github.com/iurimatias/embark-framework) - framework for Ethereum DApps  
 [IPFS WebUI](https://github.com/ipfs/webui) - frontend for IPFS  
 [MediaCrush](https://github.com/MediaCrush/MediaCrush) - website for sharing media  
 [Node Ethereum](https://github.com/ethereum/node-ethereum) - standalone or embeddable Ethereum client written for Node.js  
@@ -91,16 +94,20 @@ What you see on this page is just a tiny subset of the decentralization-enabling
 
 ### Programming - Python
 
-[Bitmassage](https://github.com/Bitmessage/PyBitmessage) - decentralized, encrypted, peer-to-peer, trustless communications protocol  
+[Bitmessage](https://github.com/Bitmessage/PyBitmessage) - decentralized, encrypted, peer-to-peer, trustless communications protocol  
+[Blockstore](https://github.com/blockstack/blockstore) - a Key-Value Store on Bitcoin  
+[Blockstore Client](https://github.com/blockstack/blockstore-client) - client-side library for interacting with blockstore  
 [Counterparty-lib](https://github.com/CounterpartyXCP/counterparty-lib) - Counterparty protocol reference implementation  
 [KA-Lite](https://github.com/learningequality/ka-lite) - lightweight web server for serving core Khan Academy content  
 [Mailpile](https://github.com/mailpile/Mailpile) - fast email client with user-friendly encryption and privacy features  
 [MediaGoblin](https://savannah.gnu.org/projects/mediagoblin) - free, decentralized Web platform (server software) for hosting and sharing many forms of digital media  
 [OpenBazaar](https://github.com/OpenBazaar/OpenBazaar) - decentralized P2P marketplace  
 [Plinth](https://github.com/telehash/plinth) - Python library for InterNetworking with TeleHash  
+[PyBitcoin](https://github.com/blockstack/pybitcoin) - Bitcoin python library  
 [PyEthereum](https://github.com/ethereum/pyethereum) - Ethereum Python client  
 [Tahoe-LAFS](https://github.com/tahoe-lafs/tahoe-lafs) - decentralized secure filesystem  
 [Tribler](https://github.com/Tribler/tribler) - BitTorrent with Tor-like anonymity, impossible to shut down  
+[ZeroNet](https://github.com/HelloZeroNet/ZeroNet) - Decentralized websites using Bitcoin crypto and BitTorrent network  
 
 ### Programming - Scala
 
