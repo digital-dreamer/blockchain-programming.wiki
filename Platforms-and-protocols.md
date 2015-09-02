@@ -161,7 +161,7 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 [Developer-focused site](https://ethdev.com/)  
 [State of the DApps](http://dapps.ethercasts.com/) - a list of known Ethereum DApps under development  
 
-**Social media:**
+### Social media: ###
 
 [Official Blog](http://blog.ethereum.org/)  
 [Ethereum SubReddit](https://www.reddit.com/r/ethereum/)  
@@ -170,17 +170,19 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 [Google Plus](http://google.com/+EthereumOrgOfficial)  
 [Meetups](http://ethereum.meetup.com/)  
 
-**Online tools:**
-
-[Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
-[Block explorer on EtherApps](https://explorer.etherapps.info/) - view blocks and transactions in the blockchain  
-[EtherCamp](http://frontier.ether.camp/) - advanced blockchain explorer, lets you see the inner workings of the decentralized virtual machine  
-[Browser-solidity](https://chriseth.github.io/browser-solidity/) - Solidity realtime compiler and runtime ([source code](https://github.com/chriseth/browser-solidity))  
-
-**Frameworks:**
+### Frameworks and libraries:###
 
 [Embark](https://iurimatias.github.io/embark-framework/) - Framework for Ethereum DApps ([source code](https://github.com/iurimatias/embark-framework))  
 [Truffle](https://github.com/ConsenSys/truffle) - A development framework for Ethereum  
+
+### Online tools:###
+
+[Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
+[Block explorer on EtherApps](https://explorer.etherapps.info/) - view blocks and transactions in the blockchain  
+[EtherChain](https://etherchain.org/) - another blockchain expolere
+[EtherCamp](http://frontier.ether.camp/) - advanced blockchain explorer, lets you see the inner workings of the decentralized virtual machine  
+[Browser-solidity](https://chriseth.github.io/browser-solidity/) - Solidity realtime compiler and runtime ([source code](https://github.com/chriseth/browser-solidity))  
+[EtherParty](http://etherparty.io/) - an online platform simplifying DApp development for non-technical people with no programming skills. It will contain an easy to use drag-and-drop visual editor and a set of pre-built contracts to pick and modify (coming soon, currently in Beta).  
 
 Eris Industries
 ---------------
