@@ -175,7 +175,12 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 [Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
 [Block explorer on EtherApps](https://explorer.etherapps.info/) - view blocks and transactions in the blockchain  
 [EtherCamp](http://frontier.ether.camp/) - advanced blockchain explorer, lets you see the inner workings of the decentralized virtual machine  
+[Browser-solidity](https://chriseth.github.io/browser-solidity/) - Solidity realtime compiler and runtime ([source code](https://github.com/chriseth/browser-solidity))  
 
+**Frameworks:**
+
+[Embark](https://iurimatias.github.io/embark-framework/) - Framework for Ethereum DApps ([source code](https://github.com/iurimatias/embark-framework))  
+[Truffle](https://github.com/ConsenSys/truffle) - A development framework for Ethereum  
 
 Eris Industries
 ---------------
