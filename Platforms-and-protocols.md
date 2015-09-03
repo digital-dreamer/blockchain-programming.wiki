@@ -158,6 +158,7 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 ### Resources: ###
 
 [Main site](https://www.ethereum.org)  
+[Official Blog](http://blog.ethereum.org/)  
 [Frontier Guide](http://ethereum.gitbooks.io/frontier-guide/content/)  
 [Ethereum Wiki](https://github.com/ethereum/wiki/wiki)  
 [Developer-focused site](https://ethdev.com/)  
@@ -165,7 +166,6 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 
 ### Social media: ###
 
-[Official Blog](http://blog.ethereum.org/)  
 [Ethereum SubReddit](https://www.reddit.com/r/ethereum/)  
 [YouTube channel](http://www.youtube.com/ethereumproject)  
 [Facebook page](https://www.facebook.com/ethereumproject)  
