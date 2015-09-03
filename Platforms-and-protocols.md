@@ -41,6 +41,7 @@ Bitcoin
 [Bitcoin Developer Documentation](https://bitcoin.org/en/developer-documentation)  
 [Bitcoin Wiki](https://en.bitcoin.it/)  
 [Bitcoin SubReddit](https://www.reddit.com/r/bitcoin)  
+[Hashmal](https://github.com/kefkius/hashmal) - Open source IDE for Bitcoin transaction scripts (experimental software).  
 
 
 Bitmessage
