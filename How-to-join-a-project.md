@@ -55,6 +55,7 @@ What you see on this page is just a tiny subset of the decentralization-enabling
 
 ### Programming - Go
 
+[Factom project](https://github.com/FactomProject/FactomCode) - decentralized immutable records for arbitrary data, anchored in the Bitcoin blockchain  
 [Go Ethereum](https://github.com/ethereum/go-ethereum) - the official golang implementation of the Ethereum protocol  
 [Go IPFS](https://github.com/ipfs/go-ipfs) - distributed file system based on BitTorrent  
 [GoGoTelehash](https://github.com/telehash/gogotelehash) - the official Telehash package for Go  
