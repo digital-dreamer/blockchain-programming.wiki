@@ -9,6 +9,7 @@ Index:
 [Counterparty](#counterparty)  
 [Ethereum](#ethereum)  
 [Eris Industries](#eris-industries)  
+[Factom](#factom)  
 [IPFS](#ipfs)  
 [MaidSafe](#maidsafe)  
 [Namecoin](#namecoin)  
@@ -216,6 +217,40 @@ The virtual machine is fully compatible with Ethereum, so you can write smart co
 [Facebook page](https://www.facebook.com/erisindustries)  
 [Twitter channel](https://twitter.com/eris_ltd)  
 [Meetups](http://www.meetup.com/erisltd/)  
+
+Factom
+------
+
+A General Purpose Data Layer for the Blockchain.
+
+### How to get started: ###
+
+Follow the [documentation for testers and early adopters](https://github.com/FactomProject/FactomDocs/blob/master/communityTesterDirections.md), it will guide you through the installation process. It also contains examples of some factom-cli commands you can try.
+
+### Where to ask questions: ###
+
+There is no official forum yet (at the time I am writing this). [Factom SubReddit](https://www.reddit.com/r/factom/) is where people ask their questions (and they are getting answered). Check the [Frequently Asked Questions](http://factom.org/faq) section first. You can also use the [contact form](http://factom.org/contact) to contact the Factom team directly.  
+
+### Quick reference: ###
+
+[Download Factom API reference (PDF)](https://github.com/FactomProject/FactomDocs/raw/master/FactomAPI.pdf)  
+
+### Resources: ###
+
+[Homepage](http://factom.org/)  
+[Offical Blog](http://blog.factom.org)  
+[GitHub repositories](https://github.com/factomproject)  
+[Download the whitepaper (PDF)](https://github.com/FactomProject/FactomDocs/raw/master/Factom_Whitepaper.pdf)  
+[Blockchain Explorer](http://explorer.factom.org/)  
+
+### Social media: ###
+
+[Factom SubReddit](https://www.reddit.com/r/factom/)  
+[Twitter channel](https://twitter.com/factomproject)  
+[Facebook page](https://facebook.com/factomproject)  
+[Google Plus](https://plus.google.com/u/0/108454739564499735232)  
+[YouTube channel](https://www.youtube.com/channel/UCZlpFmzDKrSmTObhSPuhdSw)  
+[Vimeo](https://vimeo.com/user37461034)  
 
 IPFS
 ----
