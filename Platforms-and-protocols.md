@@ -181,7 +181,7 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 
 [Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
 [Block explorer on EtherApps](https://explorer.etherapps.info/) - view blocks and transactions in the blockchain  
-[EtherChain](https://etherchain.org/) - another blockchain expolere
+[EtherChain](https://etherchain.org/) - another blockchain expolerer  
 [EtherCamp](http://frontier.ether.camp/) - advanced blockchain explorer, lets you see the inner workings of the decentralized virtual machine  
 [Browser-solidity](https://chriseth.github.io/browser-solidity/) - Solidity realtime compiler and runtime ([source code](https://github.com/chriseth/browser-solidity))  
 [EtherParty](http://etherparty.io/) - an online platform simplifying DApp development for non-technical people with no programming skills. It will contain an easy to use drag-and-drop visual editor and a set of pre-built contracts to pick and modify (coming soon, currently in Beta).  
