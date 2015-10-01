@@ -1815,6 +1815,7 @@ Moorestown, NJ: [New Jersey Bitcoin Society](http://www.meetup.com/New-Jersey-Bi
 Mount Union, Pennsylvania: [Mt Union Creative Computing Lab Experiment](http://muccle.com)  
 Mountain View, CA: [Silicon Valley Ethereum Meetup](http://www.meetup.com/EthereumSiliconValley/)  
 Mountain View, California: [HackerDojo](http://www.hackerdojo.com/)  
+Mountain View, California: [Blockchain University] (http://blockchainU.co)  
 Murphysboro, Illinois: [OpenSpace](http://Openspace.io)  
 Murrieta, CA: [Bitcoin and other Decentralization in Temecula/Murrieta](http://www.meetup.com/Bitcoin-and-other-Decentralization-in-Temecula-Murrieta/)  
 Myrtle Beach, South Carolina: [SubProto](http://subproto.com/)  
@@ -2119,5 +2120,4 @@ Caracas: [Cryptocoins Meetup Venezuela](http://www.meetup.com/Cryptocoins-Meetup
 ### Vietnam ###
 
 Thanh Pho Ho Chi Minh: [Bitcoin Saigon](http://www.meetup.com/Bitcoin-Saigon-Meetup/)  
-
 
