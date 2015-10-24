@@ -53,6 +53,7 @@ A list of Subreddits for specific topics (mining, trading) and the individual al
 **Politics**
 
 [r/BasicIncome](https://www.reddit.com/r/BasicIncome)  
+[r/Technostism](https://www.reddit.com/r/Technostism/)  
 [r/Libertarian](https://www.reddit.com/r/libertarian)  
 [r/Anarcho_Capitalism](https://www.reddit.com/r/Anarcho_Capitalism)  
 [r/PirateParty](https://www.reddit.com/r/PirateParty)  
