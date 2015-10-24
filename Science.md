@@ -15,5 +15,6 @@ Vitalik Buterin has also written a series of technical articles on the [Ethereum
 [FoldingCoin whitepaper](http://foldingcoin.net/wp/wp-content/uploads/2015/02/FoldingCoin-White-Paper-v1.0.pdf) by Robert Ross and James Sewell  
 [Analysis of the Cryptocurrency Marketplace](http://www.hackmiami.org/whitepapers/HackMiami-Analysis_of_the_Cryptocurrency_Marketplace.pdf) by Alexander Heid  
 [Enabling Blockchain Innovations with Pegged Sidechains](http://www.blockstream.com/sidechains.pdf)  
+[The Bitcoin Lightning Network - Scalable Off-Chain Instant Payments](http://lightning.network/lightning-network-paper.pdf) by Joseph Poon and Thaddeus Dryja  
 
 [Ledger Journal](http://ledgerjournal.org) - a peer-reviewed journal focused on cryptocurrency and blockchain technology. It is an open access journal, all content will be freely available under a Creative Commons license. It was launched in September 2015, and is now inviting authors to submit original research to be published in the first issue.
