@@ -176,6 +176,7 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 
 [Embark](https://iurimatias.github.io/embark-framework/) - Framework for Ethereum DApps ([source code](https://github.com/iurimatias/embark-framework))  
 [Truffle](https://github.com/ConsenSys/truffle) - A development framework for Ethereum  
+[Spore](https://github.com/mhhf/spore) - A package manager for DApps based on IPFS  
 
 ### Online tools:###
 
