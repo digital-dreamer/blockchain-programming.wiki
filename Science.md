@@ -25,7 +25,8 @@ Vitalik Buterin has also written a series of technical articles on the [Ethereum
 [NXT Whitepaper](https://wiki.nxtcrypto.org/wiki/Whitepaper:Nxt)  
 [Factom - Business Processes Secured by Immutable Audit Trails on the Blockchain](https://github.com/FactomProject/FactomDocs/blob/master/Factom_Whitepaper.pdf?raw=true)  
 
-### Decentralized cloud storage ###
+### Decentralized storage ###
+[IPFS - Content Addressed, Versioned, P2P File System](https://github.com/ipfs/papers/raw/master/ipfs-cap2pfs/ipfs-p2p-file-system.pdf) by Juan Benet  
 [Storj - A Peer-to-Peer Cloud Storage Network](http://storj.io/storj.pdf) by Shawn Wilkinson  
 [MetaDisk - A Blockchain-Based Decentralized File Storage Application](http://metadisk.org/metadisk.pdf) by Shawn Wilkinson and Jim Lowry  
 [Filecoin - A Cryptocurrency Operated File Storage Network](http://filecoin.io/filecoin.pdf)  
