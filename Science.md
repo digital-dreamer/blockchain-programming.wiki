@@ -30,6 +30,11 @@ Vitalik Buterin has also written a series of technical articles on the [Ethereum
 [Storj - A Peer-to-Peer Cloud Storage Network](http://storj.io/storj.pdf) by Shawn Wilkinson  
 [MetaDisk - A Blockchain-Based Decentralized File Storage Application](http://metadisk.org/metadisk.pdf) by Shawn Wilkinson and Jim Lowry  
 [Filecoin - A Cryptocurrency Operated File Storage Network](http://filecoin.io/filecoin.pdf)  
+[Democratizing Content Publication with Coral](http://www.coralcdn.org/docs/coral-nsdi04.pdf) by Michael J. Freedman, Eric Freudenthal, and David Mazières  
+[Escaping the Evils of Centralized Control with self-certifying pathnames](http://www.scs.stanford.edu/~dm/home/papers/mazieres:escape.ps.gz) by David Mazières and M. Frans Kaashock  
+
+### P2P Networking ###
+[Kademlia: A Peer-to-peer Information System Based on the XOR Metric](http://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf) by Petar Maymounkov and David Mazieres  
 
 ### Journals ###
 
