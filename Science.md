@@ -7,6 +7,16 @@ Whitepapers and theory behind decentralized systems
 [Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf) by Satoshi Nakamoto - also available as an [AudioBook](https://www.youtube.com/watch?v=1yYrYCE4i1c)  
 [Enabling Blockchain Innovations with Pegged Sidechains](http://www.blockstream.com/sidechains.pdf)  
 [The Bitcoin Lightning Network](http://lightning.network/lightning-network-paper.pdf) by Joseph Poon and Thaddeus Dryja  
+[The Bitcoin Backbone Protocol](https://eprint.iacr.org/2014/765.pdf) by Juan A Garay, Aggelos Kiayias and Nikos Leonardos  
+[Bitcoin-NG: A Scalable Blockchain Protocol](http://arxiv.org/pdf/1510.02037.pdf) by Ittay Eyal, Adem Efe Gencer, Emin Gun Sirer and Robbert van Renesse  
+[Eclipse Attacks on Bitcoin’s Peer-to-Peer Network](https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-heilman.pdf) by Ethan Heilman, Alison Kendler, Aviv Zohar and Sharon Goldberg  
+[Does Governance Have a Role in Pricing? Cross-Country Evidence from Bitcoin Markets](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2666243) by Robert Viglione  
+[Bitcoin in Islamic Banking and Finance](http://jibfnet.com/vol-3-no-1-june-2015-abstract-1-jibf) by Charles W Evans  
+[SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies](http://www.jbonneau.com/doc/BMCNKF15-IEEESP-bitcoin.pdf) by Joseph Bonneau, Andrew Miller, Jeremy Clark, Arvind Narayanan, Joshua A. Kroll and Edward W Felten  
+
+
+
+
 
 ### Altcoins ###
 [NuBits whitepaper](https://nubits.com/about/white-paper) by Jordan Lee  
