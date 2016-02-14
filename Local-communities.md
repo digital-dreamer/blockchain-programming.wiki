@@ -778,7 +778,7 @@ Pune: [Pune Bitcoin Meetup](http://www.meetup.com/Pune-Bitcoin-Meetup/)
 Pune: [Pune Crypto-Currency](http://www.meetup.com/Pune-Crypto-Currency/)  
 Pune: [Trestor Connect - Pune Chapter](http://www.meetup.com/Trestor-Connect-Pune-Chapter/)  
 Trivandrum, Kerala: Kerala  
-Trivandrum, Kerala: Trivandrum  
+Trivandrum, Kerala: Trivandrum  [Blockchain Interest Group](https://www.eventbrite.com/e/blockchain-interest-group-launch-tickets-21481808668)
 Trivandrum, Kerala: [IdeaCliff](http://www.ideacliff.in)  
 
 
@@ -2120,4 +2120,3 @@ Caracas: [Cryptocoins Meetup Venezuela](http://www.meetup.com/Cryptocoins-Meetup
 ### Vietnam ###
 
 Thanh Pho Ho Chi Minh: [Bitcoin Saigon](http://www.meetup.com/Bitcoin-Saigon-Meetup/)  
-
