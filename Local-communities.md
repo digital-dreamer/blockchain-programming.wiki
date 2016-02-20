@@ -776,9 +776,8 @@ New Delhi, Delhi: [WhitehatGuru.net](http://www.whitehatguru.net)
 Pune, Maharashtra: [Vigyan Ashram DIY Lab](http://www.vigyanashram.com/)  
 Pune: [Pune Bitcoin Meetup](http://www.meetup.com/Pune-Bitcoin-Meetup/)  
 Pune: [Pune Crypto-Currency](http://www.meetup.com/Pune-Crypto-Currency/)  
-Pune: [Trestor Connect - Pune Chapter](http://www.meetup.com/Trestor-Connect-Pune-Chapter/)  
-Trivandrum, Kerala: Kerala  
-Trivandrum, Kerala: Trivandrum  [Blockchain Interest Group](https://www.eventbrite.com/e/blockchain-interest-group-launch-tickets-21481808668)
+Pune: [Trestor Connect - Pune Chapter](http://www.meetup.com/Trestor-Connect-Pune-Chapter/)
+Trivandrum, Kerala: Trivandrum  [Blockchain Interest Group](https://github.com/big-org)
 Trivandrum, Kerala: [IdeaCliff](http://www.ideacliff.in)  
 
 
