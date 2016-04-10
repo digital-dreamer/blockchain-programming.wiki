@@ -146,7 +146,7 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 ### Where to ask questions: ###
 
 [Official Forum](https://forum.ethereum.org/)  
-[StackExchange](https://area51.stackexchange.com/proposals/89704/ethereum)  
+[StackExchange](https://ethereum.stackexchange.com/)  
 [Q&A on StackOverflow](http://stackoverflow.com/search?tab=newest&q=ethereum)  
 [IRC and Skype channels](https://forum.ethereum.org/discussion/1495/chat-with-the-ethereum-community-on-skype-and-irc)  
 
