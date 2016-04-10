@@ -277,7 +277,8 @@ A P2P distributed file system.
 ### Resources: ###
 
 [Homepage](http://ipfs.io/)  
-[GitHub repository](https://github.com/ipfs/ipfs)  
+[Main GitHub repository](https://github.com/ipfs/ipfs) - links to other repositories  
+[Awesome IPFS](https://github.com/ipfs/awesome-ipfs) - Useful resources for using IPFS and building things on top of it  
 [Whitepaper download](https://github.com/ipfs/ipfs/blob/master/papers/ipfs-cap2pfs/ipfs-p2p-file-system.pdf?raw=true)  
 [YouTube channel](https://www.youtube.com/channel/UCdebzB67qU_VBRrae9Vjxww)  
 [Twitter channel](https://twitter.com/ipfsbot)
