@@ -10,6 +10,9 @@ A class course for serious blockchain developers in the Bay Area, uploads many l
 [EtherCasts](https://www.youtube.com/channel/UCruzgbuOs-7X9BINIGPAsrQ)  
 Lectures and other videos from the Ethereum project.
 
+[Blockchain Workshops](https://www.youtube.com/channel/UC9Lmf5FfNkSmYMoxhQh5ktA)  
+Talks and lectures from blockchain meetup events around the world.
+
 [Andreas Olofsson](https://www.youtube.com/channel/UCJZbOGtzSUPwwpQ7yW8f8wQ/playlists)  
 Includes tutorials for Solidity and DApp development.
 
