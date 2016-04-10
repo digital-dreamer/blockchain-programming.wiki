@@ -141,7 +141,7 @@ A decentralized Web 3.0 publishing platform featuring stateful user-created digi
 
 There is now a user friendly tutorial on the [official Ethereum website](https://www.ethereum.org/). It will guide you through the basics, from installing the software to run a node, to building smart contracts in Solidity and deploying them to the blockchain.
 
-For more information, see this free eBook called [Ethereum Frontier Guide](http://ethereum.gitbooks.io/frontier-guide/content/) - also available for download in [ePUB](https://www.gitbook.com/download/epub/book/ethereum/frontier-guide), [MOBI](https://www.gitbook.com/download/mobi/book/ethereum/frontier-guide) and [PDF](https://www.gitbook.com/download/pdf/book/ethereum/frontier-guide) formats.
+For more information, see the [Ethereum Homestead Documentation](http://www.ethdocs.org/en/latest/)  
 
 ### Where to ask questions: ###
 
@@ -159,7 +159,9 @@ For more information, see this free eBook called [Ethereum Frontier Guide](http:
 
 [Main site](https://www.ethereum.org)  
 [Official Blog](http://blog.ethereum.org/)  
-[Frontier Guide](http://ethereum.gitbooks.io/frontier-guide/content/)  
+[Homestead Documentation](http://www.ethdocs.org/en/latest/) - up to date documentation  
+[Solidity Language Documentation](https://solidity.readthedocs.org/en/latest/) - docs for solidity, the most popular Ethereum programming language  
+[Frontier Guide](http://ethereum.gitbooks.io/frontier-guide/content/) - docs from the previous ethereum phase  
 [Ethereum Wiki](https://github.com/ethereum/wiki/wiki)  
 [Developer-focused site](https://ethdev.com/)  
 [State of the DApps](http://dapps.ethercasts.com/) - a list of known Ethereum DApps under development  
@@ -278,7 +280,8 @@ A P2P distributed file system.
 
 [Homepage](http://ipfs.io/)  
 [Main GitHub repository](https://github.com/ipfs/ipfs) - links to other repositories  
-[Awesome IPFS](https://github.com/ipfs/awesome-ipfs) - Useful resources for using IPFS and building things on top of it  
+[Awesome IPFS](https://github.com/ipfs/awesome-ipfs) - useful resources for using IPFS and building things on top of it  
+[Official blog](https://ipfs.io/blog/)  
 [Whitepaper download](https://github.com/ipfs/ipfs/blob/master/papers/ipfs-cap2pfs/ipfs-p2p-file-system.pdf?raw=true)  
 [YouTube channel](https://www.youtube.com/channel/UCdebzB67qU_VBRrae9Vjxww)  
 [Twitter channel](https://twitter.com/ipfsbot)
