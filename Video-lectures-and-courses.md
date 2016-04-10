@@ -7,6 +7,9 @@ Decentralized applications:
 [Blockchain University](https://www.youtube.com/channel/UCJ5uHx90mZGlK0lC-GSmtzw)  
 A class course for serious blockchain developers in the Bay Area, uploads many lectures to Youtube.
 
+[Ethereum project](https://www.youtube.com/user/ethereumproject/videos)  
+Contains talks and lectures from ethereum foundation sponsored events like the DEVCON.
+
 [EtherCasts](https://www.youtube.com/channel/UCruzgbuOs-7X9BINIGPAsrQ)  
 Lectures and other videos from the Ethereum project.
 
