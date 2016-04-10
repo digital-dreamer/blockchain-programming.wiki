@@ -149,6 +149,7 @@ For more information, see the [Ethereum Homestead Documentation](http://www.ethd
 [StackExchange](https://ethereum.stackexchange.com/)  
 [Q&A on StackOverflow](http://stackoverflow.com/search?tab=newest&q=ethereum)  
 [IRC and Skype channels](https://forum.ethereum.org/discussion/1495/chat-with-the-ethereum-community-on-skype-and-irc)  
+[Gitter chat rooms](https://gitter.im/orgs/ethereum/rooms)  
 
 ### Quick reference: ###
 
