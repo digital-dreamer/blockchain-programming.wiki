@@ -125,6 +125,7 @@ If you know another language, you can contribute by translating the user interfa
 [Counterwallet](https://www.transifex.com/projects/p/counterwallet/) - Counterparty web wallet  
 [Dash](https://www.transifex.com/projects/p/dash/) - cryptocurrency that enables anonymous payments  
 [GNU social](https://www.transifex.com/projects/p/gnu-social/) - federated social network  
+[IPFS](https://www.transifex.com/ipfs/ipfs/) - distributed file system based on BitTorrent  
 [Lighthouse](https://www.transifex.com/projects/p/lighthouse-app/) - P2P crowdfunding app that uses Bitcoin  
 [Mailpile](https://www.transifex.com/otf/mailpile/) - fast email client with user-friendly encryption and privacy features  
 [Mediagoblin](https://chapters.gnu.org/projects/mediagoblin/) - free, decentralized Web platform (server software) for hosting and sharing many forms of digital media  
