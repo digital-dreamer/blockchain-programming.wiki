@@ -179,6 +179,7 @@ For more information, see the [Ethereum Homestead Documentation](http://www.ethd
 
 [Embark](https://iurimatias.github.io/embark-framework/) - Framework for Ethereum DApps ([source code](https://github.com/iurimatias/embark-framework))  
 [Truffle](https://github.com/ConsenSys/truffle) - A development framework for Ethereum  
+[Dapple](https://github.com/nexusdev/dapple) - solidity develoment tool set  
 [Spore](https://github.com/mhhf/spore) - A package manager for DApps based on IPFS  
 
 ### Online tools:###
@@ -230,7 +231,9 @@ A General Purpose Data Layer for the Blockchain.
 
 ### How to get started: ###
 
-Follow the [documentation for testers and early adopters](https://github.com/FactomProject/FactomDocs/blob/master/communityTesterDirections.md), it will guide you through the installation process. It also contains examples of some factom-cli commands you can try.
+The [Binaries Install Guide](https://www.factom.com/howto/binaries-install-guide/) shows how to easily install Factom on Windows, Mac and Linux. Alternatively, you can install it using [go get](https://github.com/FactomProject/FactomDocs/blob/master/communityTesterDirections.md). There are also [other guides](https://www.factom.com/howto/), covering topics like using Factoids and Entry credits, the GUI wallet, and examples of commands you can execute with factom-cli.
+
+Entry credits are sold at the [store](https://www.factom.com/entry-credits/). It costs only 2 USD to get 400 entry credits. For 10 credits, you can create your own chain. Another way is to buy Factoids on an exchange, and [convert them to entry credits](https://www.factom.com/howto/convert-factoids-to-entry-credits/).
 
 ### Where to ask questions: ###
 
@@ -247,6 +250,7 @@ There is no official forum yet (at the time I am writing this). [Factom SubReddi
 [GitHub repositories](https://github.com/factomproject)  
 [Download the whitepaper (PDF)](https://github.com/FactomProject/FactomDocs/raw/master/Factom_Whitepaper.pdf)  
 [Blockchain Explorer](http://explorer.factom.org/)  
+[Factom status](http://factomstatus.com/) - network status and announcements. Check this page if you get errors.
 
 ### Social media: ###
 
