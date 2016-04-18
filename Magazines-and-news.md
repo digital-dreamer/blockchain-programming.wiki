@@ -16,6 +16,15 @@ The LTB Network is best described as an experimental community platform.  Crypto
 [newsBTC](http://www.newsbtc.com/)  
 Founded in October 2013 with the goal of educating and informing those curious about the virtual currency that is Bitcoin. Our goal is to publish useful news articles, interviews, and other bits of information that help you better understand the Bitcoin ecosystem.
 
+[CoinTelegraph](http://cointelegraph.com/)  
+CoinTelegraph is a completely independent publication covering cryptocurrency, the blockchain, decentralized applications, the internet of finance and the next gen web.
+
+[news.bitcoin.com](https://news.bitcoin.com/)  
+Bitcoin News is operated by Saint Bitts LLC, a company incorporated in the country of Saint Kitts and Nevis. This website is intended to deliver news about bitcoin. We do not control or represent bitcoin in any way.
+
+[CryptoCoinsNews](https://www.cryptocoinsnews.com/)  
+Get the latest Bitcoin News from the World's Leading & Independent Bitcoin News Source
+
 [Virtual Currency Today](http://www.virtualcurrencytoday.com/)  
 Virtual Currency Today is the preferred source of information on virtual currencies for the business marketplace. We regularly report on: the rapidly evolving world of virtual currencies themselves; the technology providers assembling the tools that allow virtual currencies to be used for payments and other transactions; the businesses and other entities moving to accept virtual currencies from consumers; the financial institutions and governments seeking to establish rules and regulations for virtual currencies (while also investigating how they themselves might benefit); the investment community helping to shape the virtual-currency landscape; and much more. 
 
