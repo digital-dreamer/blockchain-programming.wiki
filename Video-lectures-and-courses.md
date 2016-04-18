@@ -34,6 +34,9 @@ James D'Angelo: Bitcoin 101 Blackboard Series, "A beginner's guide to all things
 [Bitcoin and Cryptocurrency Technologies Online Course](https://www.youtube.com/channel/UCNcSSleedtfyDuhBvOQzFzQ) by Princeton University  
 Topics: How does Bitcoin work? What makes Bitcoin different? How secure are your Bitcoins? How anonymous are Bitcoin users? What determines the price of Bitcoins? Can cryptocurrencies be regulated? What might the future hold?
 
+[Andreas Antonopoulos' channel](https://www.youtube.com/user/aantonop/videos)  
+Bitcoin talks by Andreas Antonopoulos.
+
 [Master Bitcoin](https://www.youtube.com/channel/UC6TfbkfsuVKjGhurTbtxr1g)  
 An introduction to the fundamentals of bitcoin / cryptocurrency.
 
