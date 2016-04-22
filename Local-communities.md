@@ -777,8 +777,7 @@ Pune, Maharashtra: [Vigyan Ashram DIY Lab](http://www.vigyanashram.com/)
 Pune: [Pune Bitcoin Meetup](http://www.meetup.com/Pune-Bitcoin-Meetup/)  
 Pune: [Pune Crypto-Currency](http://www.meetup.com/Pune-Crypto-Currency/)  
 Pune: [Trestor Connect - Pune Chapter](http://www.meetup.com/Trestor-Connect-Pune-Chapter/)
-Trivandrum, Kerala: Trivandrum  [Blockchain Interest Group](https://github.com/big-org)
-Trivandrum, Kerala: [IdeaCliff](http://www.ideacliff.in)  
+Trivandrum, Kerala: [Blockchain Interest Group](http://big-org.github.io/)
 
 
 ### Indonesia ###
