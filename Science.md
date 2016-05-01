@@ -31,6 +31,11 @@ Whitepapers and theory behind decentralized systems
 Vitalik Buterin has also written a series of technical articles on the [Ethereum blog](https://blog.ethereum.org/author/vitalik-buterin/)  
 [IBM adept whitepaper](https://www.evernote.com/shard/s15/sh/a0b8847e-0cd7-4748-8b4d-396c39558c35/200022bfb620e02d/res/25644d6d-dea7-4042-beac-42749699c048/IBM%20ADEPT%20Practictioner%20Perspective%20-%20Pre%20Publication%20Draft%20-%207%20Jan%202015.pdf) early release  
 
+### DApps, DAOs and Smart contracts ###
+[Decentralized autonomous organization to automate governance](https://download.slock.it/public/DAO/WhitePaper.pdf) by Christoph Jentzsch (slock.it)  
+[Decentralized value distribution system for blockchain based applications](http://backfeed.cc/assets/docs/TechnicalSummary.pdf) by BackFeed  
+[An economic system for blockchain based applications](http://backfeed.cc/assets/docs/BackfeedEconomicModel.pdf) by BackFeed  
+
 ### Other platforms ###
 [NXT Whitepaper](https://wiki.nxtcrypto.org/wiki/Whitepaper:Nxt)  
 [Factom - Business Processes Secured by Immutable Audit Trails on the Blockchain](https://github.com/FactomProject/FactomDocs/blob/master/Factom_Whitepaper.pdf?raw=true)  
