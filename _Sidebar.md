@@ -1,6 +1,7 @@
 **Pages:**  
 
 [Platforms and protocols](https://github.com/digital-dreamer/blockchain-programming/wiki/Platforms-and-protocols)  
+[Glossary of terms](https://github.com/digital-dreamer/blockchain-programming/wiki/Glossary-of-terms)  
 [Video lectures and courses](https://github.com/digital-dreamer/blockchain-programming/wiki/Video-lectures-and-courses)  
 [Books](https://github.com/digital-dreamer/blockchain-programming/wiki/books)  
 [Magazines and news](https://github.com/digital-dreamer/blockchain-programming/wiki/Magazines-and-news)  
