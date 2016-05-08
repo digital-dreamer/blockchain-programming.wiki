@@ -14,10 +14,6 @@ Whitepapers and theory behind decentralized systems
 [Bitcoin in Islamic Banking and Finance](http://jibfnet.com/vol-3-no-1-june-2015-abstract-1-jibf) by Charles W Evans  
 [SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies](http://www.jbonneau.com/doc/BMCNKF15-IEEESP-bitcoin.pdf) by Joseph Bonneau, Andrew Miller, Jeremy Clark, Arvind Narayanan, Joshua A. Kroll and Edward W Felten  
 
-
-
-
-
 ### Altcoins ###
 [NuBits whitepaper](https://nubits.com/about/white-paper) by Jordan Lee  
 [Peercoin - Peer-to-Peer Crypto-Currency with Proof-of-Stake](http://peercoin.net/whitepaper) by Sunny King and Scott Nadal  
@@ -35,6 +31,8 @@ Vitalik Buterin has also written a series of technical articles on the [Ethereum
 [Decentralized autonomous organization to automate governance](https://download.slock.it/public/DAO/WhitePaper.pdf) by Christoph Jentzsch (slock.it)  
 [Decentralized value distribution system for blockchain based applications](http://backfeed.cc/assets/docs/TechnicalSummary.pdf) by BackFeed  
 [An economic system for blockchain based applications](http://backfeed.cc/assets/docs/BackfeedEconomicModel.pdf) by BackFeed  
+[Augur: a Decentralized, Open-Source Platform for Prediction Markets](http://augur.link/augur.pdf) by Dr. Jack Peterson and Joseph Krug  
+[Digix’s whitepaper:The Gold Standard in Crypto Assets](https://www.weusecoins.com/assets/pdf/library/Digix%20Whitepaper%20-%20The%20Gold%20Standard%20in%20Crypto%20Assets.pdf) by Anthony C. Eufemio, Kai C. Chng and Shaun Djie
 
 ### Other platforms ###
 [NXT Whitepaper](https://wiki.nxtcrypto.org/wiki/Whitepaper:Nxt)  
