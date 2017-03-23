@@ -9,6 +9,9 @@ Bitcoin and other cryptocurrencies
 [Mastering Bitcoin: Unlocking Digital Cryptocurrencies](http://www.amazon.com/Mastering-Bitcoin-Unlocking-Digital-Cryptocurrencies/dp/1449374042) by Andreas M. Antonopoulos  
 Mastering Bitcoin is essential reading for everyone interested in learning about bitcoin basics, the technical operation of bitcoin, or if you're building the next great bitcoin killer app or business. From using a bitcoin wallet to buy a cup of coffee, to running a bitcoin marketplace with hundreds of thousands of transactions, or collaboratively building new financial innovations that will transform our understanding of currency and credit, this book will help you engineer money.
 
+[Mastering Ethereum: Building Smart Contracts and Dapps](https://www.amazon.com/Mastering-Ethereum-Building-Smart-Contracts/dp/1491971940) by Andreas M. Antonopoulos and Gavin Wood  
+If you’re looking to get started with the Ethereum protocol—or are among the many open source developers, integrators, and system administrators already working with this platform—Mastering Ethereum is the definitive book on the topic. Authors Gavin Wood and Andreas Antonopoulos provide everything you need to know about building smart contracts and decentralized autonomous organizations on the Ethereum blockchain.
+
 [The Age of Cryptocurrency: How Bitcoin and Digital Money Are Challenging the Global Economic Order](http://www.amazon.com/Age-Cryptocurrency-Bitcoin-Challenging-Economic/dp/1250081556) by Paul Vigna and Michael J. Casey  
 Vigna and Casey demystify cryptocurrency-its origins, its function, and what you need to know to navigate a cyber-economy. The digital currency world will look very different from the paper currency world; The Age of Cryptocurrency will teach you how to be ready.
 
