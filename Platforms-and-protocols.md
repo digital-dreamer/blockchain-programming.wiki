@@ -175,14 +175,14 @@ For more information, see the [Ethereum Homestead Documentation](http://www.ethd
 [Google Plus](http://google.com/+EthereumOrgOfficial)  
 [Meetups](http://ethereum.meetup.com/)  
 
-### Frameworks and libraries:###
+### Frameworks and libraries: ###
 
 [Embark](https://iurimatias.github.io/embark-framework/) - Framework for Ethereum DApps ([source code](https://github.com/iurimatias/embark-framework))  
 [Truffle](https://github.com/ConsenSys/truffle) - A development framework for Ethereum  
 [Dapple](https://github.com/nexusdev/dapple) - solidity develoment tool set  
 [Spore](https://github.com/mhhf/spore) - A package manager for DApps based on IPFS  
 
-### Online tools:###
+### Online tools: ###
 
 [Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
 [Block explorer on EtherApps](https://explorer.etherapps.info/) - view blocks and transactions in the blockchain  
