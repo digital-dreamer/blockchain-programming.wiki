@@ -71,7 +71,9 @@ Reddit alternatives
 
 There are many interesting communities on Reddit, but Reddit itself is a centralized proprietary service. Several people are currently trying to implement a decentralized version, and some of these are already in beta phase, although they still lack functions and have a much smaller user base. If you like being an early adopter, you can join one of them, and help with catching bugs and suggesting improvements.  
 
+[Steemit](https://steemit.com/) - blockchain based reddit built on the Steem platform, currently in public beta  
 [Frizbee](https://frizbee.co/) - federated (forums are stored on nodes, anyone can run a node)  
 [CoinAwesome](https://coinawesome.com/) - decentralized (all content is stored in a blockchain, which can parsed by a web frontend)  
 [Voat](https://voat.co/) - centralized and closed source just like Reddit, but promises to log all moderation to avoid censorship  
-[DATT (Decentralize All The Things)](http://datt.co/) - under development, no public beta yet  
+[Synereo](http://www.synereo.com/) - under development  
+[DATT](http://datt.co/) - renamed to "Yours", their servers seem to be offline now (June 2017)
