@@ -12,6 +12,7 @@ Some projects run their own forums or messaging boards:
 [Bitmessage Forum](https://bitmessage.org/forum/index.php?board=1.0)  
 [BitShares Forum](https://bitsharestalk.org/)  
 [Counterparty Forum](https://counterpm.org/)  
+[Safex Forum](https://safe.exchange/)  
 [SAFE Network Forum](https://forum.safenetwork.io/)  
 [Namecoin Forum](https://forum.namecoin.info/)  
 [NXT Forum](https://nxtforum.org/)  
@@ -29,6 +30,7 @@ There are many Subreddits devoted to various decentralization-realted subjects. 
 [r/BitShares](https://www.reddit.com/r/BitShares)  
 [r/Counterparty_XCP](https://www.reddit.com/r/counterparty_xcp)  
 [r/OpenBazaar](https://www.reddit.com/r/OpenBazaar)  
+[r/Safex](https://www.reddit.com/r/Safex)  
 [r/LighthouseProjects](https://www.reddit.com/r/LighthouseProjects)  
 [r/CryptoCurrency](https://www.reddit.com/r/CryptoCurrency)  
 A list of Subreddits for specific topics (mining, trading) and the individual altcoins is [here](https://www.reddit.com/r/CryptoCurrency/wiki/directory).  
