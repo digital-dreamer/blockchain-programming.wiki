@@ -1175,7 +1175,7 @@ Kigali: [Ethereum Kigali Meetup](http://www.meetup.com/Ethereum-Kigali-Meetup/)
 
 Belgrade: SmokedLogic  
 Belgrade: [Hacklab Belgrade](http://oosm.org)  
-Beograd: [Beograd Bitcoin Meetup](http://www.meetup.com/Beograd-Bitcoin-Meetup/)  
+Beograd: [Beograd Bitcoin Developers](https://www.meetup.com/Belgrade-Bitcoin-Developers/)  
 Novi Sad, Vojvodina: [LUGoNS](https://lugons.org)  
 Senta, Vojvodina: Hackerspace Zenta  
 
