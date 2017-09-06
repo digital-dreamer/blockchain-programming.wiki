@@ -10,12 +10,15 @@ Index:
 [Ethereum](#ethereum)  
 [Eris Industries](#eris-industries)  
 [Factom](#factom)  
+[IOTA](#iota)  
 [IPFS](#ipfs)  
+[Lisk](#lisk)  
 [MaidSafe](#maidsafe)  
 [Namecoin](#namecoin)  
 [NXT](#nxt)  
 [Omni](#omnimastercoin)  
 [Ripple](#ripple)  
+[Sia](#sia)  
 [Storj](#storj)  
 
 
@@ -262,6 +265,42 @@ There is no official forum yet (at the time I am writing this). [Factom SubReddi
 [YouTube channel](https://www.youtube.com/channel/UCZlpFmzDKrSmTObhSPuhdSw)  
 [Vimeo](https://vimeo.com/user37461034)  
 
+IOTA
+----
+
+A distributed ledger designed for the Internet of Things, using Tangle instead of Blockchain. There are no blocks, new transactions reference and validate the previous ones. This offers scalable microtransactions with zero fees and no need for miners.
+
+### How to get started: ###
+There is an easy to use GUI wallet with precompiled binaries for [Windows](https://iota.readme.io/docs/windows), [MAC OS X](https://iota.readme.io/docs/mac-os-x) and [Linux](https://iota.readme.io/docs/linux). It will guide you through the process of creating a seed/password, etc.
+
+If you want to use IOTA for an actual IoT device, you should get the IOTA Reference Implementation (IRI) instead of the GUI wallet. Either use a precompiled IRI [release](https://github.com/iotaledger/iri/releases), or compile the [source code](https://github.com/iotaledger/iri) yourself. Next step is to get a "neighbor", another node that will pair with you. The easiest way is to go to the `#nodesharing` channel IOTA's [Slack](https://slack.iota.org/) and ask there. You should also read the [documentation](https://iota.readme.io/docs) to see how IOTA works and what you can do with it.
+
+You can get tokens form [/r/IOTAFaucet](https://www.reddit.com/r/IOTAFaucet/), a faucet implemented as a Reddit bot.
+
+[Learn.IOTA](https://learn.iota.org/) has a section for [tutorials](https://learn.iota.org/tutorials) for various programming languages and use cases, but it is very new and as of September 2017, there is not much content there, the categories are mostly empty, but since anyone form the community can submit new tutorials, it may change soon.
+
+### Where to ask questions: ###
+[Official Forum](https://forum.iota.org/)  
+[Slack](https://slack.iota.org/)  
+
+### Quick reference: ###
+[API Reference](https://iota.readme.io/docs/getnodeinfo)  
+
+### Resources: ###
+[Reddit](https://www.reddit.com/r/Iota/) - active discussion, lots of links  
+[YouTube](https://www.youtube.com/channel/UC8xt_puwPKpLwP_UTAa7YIQ) - almost empty  
+[Documentation](https://iota.readme.io/docs)  
+[Whitepaper](http://iotatoken.com/IOTA_Whitepaper.pdf)  
+[GitHub](https://github.com/iotaledger)  
+[Blog](https://learn.iota.org/blog)  
+
+### Online tools: ###
+[IOTA Converters](https://laurencetennant.com/iota-tools/) - converts normal units to trits/trytes, and dollars to iota according to the exchange rate.  
+[IOTA Tools](https://iota.felixseele.de/) - includes address checksum calculator and transaction decoder.  
+[iota.tips](http://www.iota.tips/) - tangle explorer  
+[iotasear.ch](https://iotasear.ch/) - tangle explorer  
+[thetangle.org](https://thetangle.org/) - tangle explorer  
+
 IPFS
 ----
 
@@ -292,6 +331,40 @@ A P2P distributed file system.
 [YouTube channel](https://www.youtube.com/channel/UCdebzB67qU_VBRrae9Vjxww)  
 [Twitter channel](https://twitter.com/ipfsbot)
 
+Lisk
+----
+
+### How to get started: ###
+
+There is a wallet called Lisk Nano, available precompiled for [Windows, MAC OS X and Linux](https://lisk.io/download). This is useful if you only intend to use Lisk as a currency.
+
+If you want to build smart contacts on top of it, you need Lisk Core. It can be [compiled from source](https://docs.lisk.io/docs/core-pre-installation-source), there is a [precompiled binary for Linux](https://docs.lisk.io/docs/core-pre-installation-binary). A [docker image](https://docs.lisk.io/docs/core-pre-installation-docker) is available but will only run on distributions that support Docker Community Edition (CE). Installation instructions for mainnet and testnet using all 3 methods are [here](https://docs.lisk.io/docs/core-installation).
+
+When you have Lisk Core installed, learn how to use its [API](https://docs.lisk.io/docs/lisk-api). API calls can be issued using the command line interface tool [Lisky](https://www.npmjs.com/package/lisky).
+
+To write Lisk applications using JavaScript, get [Lisk-JS](https://liskhq.github.io/lisk-js/index.html), a JavaScript library that can run on the back end using Node.js, or in the browser as a Browserify module, or a standalone script (the link also offers a CDN hosted version).
+
+
+### Where to ask questions: ###
+[Forum](https://forum.lisk.io/)  
+[Community chat](https://lisk.chat/home)  
+[Developer chat](http://gitter.im/LiskHQ/lisk)  
+
+### Quick reference: ###
+
+[API Reference - command line](https://docs.lisk.io/docs/lisk-api)  
+[API Reference - JavaScript](https://liskhq.github.io/lisk-js/example/api.html)  
+
+### Resources: ###
+[Website](https://lisk.io/)  
+[Blog](https://blog.lisk.io/)  
+[GitHub](https://github.com/LiskHQ)  
+[Twitter](https://mobile.twitter.com/LiskHQ)  
+[Facebook](https://www.facebook.com/Lisk-1118720888180640)  
+
+### Online tools: ###
+[Block explorer](https://explorer.lisk.io/)  
+[Lisk-JS experiment](https://liskhq.github.io/lisk-js/example/experiment.html) - on line demonstration of using Lisk testnet from JavaScript.
 
 MaidSafe
 --------
@@ -414,6 +487,31 @@ A payment system, currency exchange and remittance network by Ripple Labs.
 [GitHub](https://github.com/ripple)  
 [Ripple SubReddit](https://www.reddit.com/r/Ripple/)  
 
+Sia
+---
+
+Decentralized cloud storage.
+
+### How to get started: ###
+Install the Sia Daemon, which is available precompiled for [Windows, MAC OS X and Linux](http://sia.tech/apps/#daemon). You can also compile if from [source](https://github.com/NebulousLabs/Sia). Follow the [API quickstart guide](https://blog.sia.tech/api-quickstart-guide-f1d160c05235) to learn how to access the API. A complete specification of API calls is in the [API documentation](https://github.com/NebulousLabs/Sia/blob/master/doc/API.md).
+
+To get some tokens to play with - there is currently no free faucet (as of September 2017), but you can exchange as small amount of any other cryptocurrency for SIA using [Shapeshift.io](https://shapeshift.io/). Other option are listed [here](http://sia.tech/get-siacoin/).
+
+### Where to ask questions: ###
+[Official forum](https://forum.sia.tech/)  
+[Discord](https://discord.gg/sFCT3Ar)  
+
+### Quick reference: ###
+[API Reference](https://github.com/NebulousLabs/Sia/blob/master/doc/API.md)  
+
+### Resources: ###
+[Reddit](https://www.reddit.com/r/siacoin/)  
+[Twitter](https://mobile.twitter.com/SiaTechHQ)  
+[Website](http://sia.tech/)  
+[Blog](https://blog.sia.tech/)  
+
+### Online tools: ###
+[Sia Explorer](http://explore.sia.tech/) - block explorer  
 
 Storj
 -----
