@@ -37,6 +37,8 @@ Bitcoin
 
 ### Quick reference: ###
 
+[JsonRPC API Calls](https://en.bitcoin.it/wiki/Original_Bitcoin_client/API_Calls_list)  
+[Script Opcodes](https://en.bitcoin.it/wiki/Script)  
 [Bitcoin Developer Reference](https://bitcoin.org/en/developer-reference)  
 
 ### Resources: ###
