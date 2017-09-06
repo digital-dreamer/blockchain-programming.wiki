@@ -37,7 +37,7 @@ Currencies
 ### Bitcoin ###
 
 *Recommended client:* Bitcoin Core  
-*Ports to open:* 8333  
+*Port to open:* 8333  
 *Disk space requirements:* 200 GB  
 *Other client options:* This is a complex topic, there are disputes and even hard forks concerning scaling solutions. Bitcoin Core is the conservative choice, the original and most popular client. If you decide you want to support one of the opposing sides, you can download a modified client from them. But you should do some research before you decide, because this can put you on a separate blockchain outside Bitcoin, without a chance to send or see Bitcoin transactions. Example: Bitcoin Cash now has its own chain that diverged in the summer of 2017.  
 
@@ -49,7 +49,7 @@ Extract bitcoind, put it within PATH, and run it with the daemon parameter: `bit
 
 ### Dash ###
 *Recommended client:* Dash Core  
-*Ports to open:* 9999  
+*Port to open:* 9999  
 *Disk space requirements:* 8 GB  
 *Other client options:* There are desktop wallets like Jaxx and Exodus, but no other daemon that I know of.  
 
@@ -61,7 +61,7 @@ Extract dashd, put it within PATH, and run it with the daemon parameter: `dashd 
 
 ### Dogecoin ###
 *Recommended client:* Dogecoin  
-*Ports to open:* 22556  
+*Port to open:* 22556  
 *Disk space requirements:* 30 GB  
 *Other client options:* -none-  
 
@@ -73,7 +73,7 @@ Extract the files from the archive, put them in their appropriate folders, then 
 
 ### Ethereum ###
 *Recommended client:* geth  
-*Ports to open:* 30303  
+*Port to open:* 30303  
 *Disk space requirements:* 150 GB  
 *Other client options:* parity, cpp-ethereum  
 
@@ -87,7 +87,7 @@ Extract geth, put it within PATH, and run it. Geth doesn't have a daemon mode, b
 
 ### Litecoin ###
 *Recommended client:* litecoin core  
-*Ports to open:* 9333  
+*Port to open:* 9333  
 *Disk space requirements:* 15 GB  
 *Other client options:*  
 
@@ -99,7 +99,7 @@ Extract litecoind, put it within PATH, and run it with the daemon parameter: `li
 
 ### Monero ###
 *Recommended client:* monero  
-*Ports to open:* 18080  
+*Port to open:* 18080  
 *Disk space requirements:* 40 GB  
 *Other client options:*  
 
@@ -111,7 +111,7 @@ Extract monerod, put it within PATH, and run it with the daemon parameter: `mone
 
 ### Zcash ###
 *Recommended client:* zcash  
-*Ports to open:* 8233  
+*Port to open:* 8233  
 *Disk space requirements:* 10 GB  
 *Other client options:*  
 
