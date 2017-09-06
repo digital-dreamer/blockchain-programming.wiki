@@ -1,6 +1,17 @@
 How to run a full node
 ======================
 
+* [Basic instructions](#basic-instructions)
+* [Currencies](#currencies)
+  * [Bitcoin](#bitcoin)
+  * [Dash](#dash)
+  * [Dogecoin](#dogecoin)
+  * [Ethereum](#ethereum)
+  * [Litecoin](#litecoin)
+  * [Monero](#monero)
+  * [Zcash](#zcash)
+
+
 Basic instructions
 ------------------
 
