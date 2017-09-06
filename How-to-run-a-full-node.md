@@ -1,0 +1,111 @@
+How to run a full node
+======================
+
+Basic instructions
+------------------
+
+What are full nodes good for? A cryptocurrency like Bitcoin is a network of peer-to-peer (P2P) nodes. A full node is one that has the whole blockchain. Not only does it store a copy, but it can help other nodes to sync with it, relay transactions and blocks, and help connect other nodes to the network. A full node doesn't have to mine (create new blocks).
+
+Apart from supporting your favorite currency, a node can be used like a server for your applications. This has several advantages over using a public block explorer API. You are not dependent on an external service that can go down, or strictly limit the number of requests, like some APIs do. It gives you access to wallet-style functions, like sending money, which a public API cannot provide. In case of currencies like Monero, where everything is encrypted, running a node is the only option to read balance, even when you have a view key to the wallet.
+
+Also, if you want to use a new currency that doesn't have any public block explorer API yet, you can simply run a node and create your own API by using JSON RPC commands on the node.
+
+Stable nodes are more helpful to the network. An ideal node is one that stays on line permanetly, with a good Internet connection. But you don't need access to a server in a data center. P2P networks can easily handle nodes disconnecting and coming back on line.
+
+If you want to use the node with real money, keep safety in mind. Protect the private keys. If you use JSON RPC, don't expose its port to the Internet. Verify the client's checksum to make sure it wasn't altered, and don't trust any links you see on this page. It is a wiki, anyone could put a fake client here.
+
+The initial download of the blockchain, when your node is catching up with the history so far, can take a lot of time (days, even weeks on a slow computer). The blockchain also takes up disk space. For each currency below, there is an estimate for how much disc space you should have (based on data folder sizes of those nodes), but it is always better to have more free space, because the blockchain keeps growing.
+
+Each node needs a port to connect to the P2P network. I listed the port number for each currency. If your server has a public IP address, simply allow this port or inbound connections. If the server is behind NAT (doesn't have a public IP), you should set port forwarding for that port. In case of a computer behind a router, the port forwarding settings can be found on the router's administration interface. A node will still be able to connect to the network if the port cannot be accessed from the outside, but connections work better if the port is open, because others will be able to connect to your node as well.
+
+There is also a recommended client (the official, most stable one that can run in daemon mode), plus some other options. You should keep your client up to date. New versions may be released because of bugs, attack on the system or consensus rule changes.
+
+Currencies
+----------
+
+### Bitcoin ###
+
+*Recommended client:* Bitcoin Core  
+*Ports to open:* 8333  
+*Disk space requirements:* 200 GB  
+*Other client options:* This is a complex topic, there are disputes and even hard forks concerning scaling solutions. Bitcoin Core is the conservative choice, the original and most popular client. If you decide you want to support one of the opposing sides, you can download a modified client from them. But you should do some research before you decide, because this can put you on a separate blockchain outside Bitcoin, without a chance to send or see Bitcoin transactions. Example: Bitcoin Cash now has its own chain that diverged in the summer of 2017.  
+
+Installation:
+
+[https://bitcoin.org/en/download](https://bitcoin.org/en/download)  
+
+Extract bitcoind, put it within PATH, and run it with the daemon parameter: `bitcoind -daemon`. It will create a background process and start downloading the blockchain.
+
+### Dash ###
+*Recommended client:* Dash Core  
+*Ports to open:* 9999  
+*Disk space requirements:* 8 GB  
+*Other client options:* There are desktop wallets like Jaxx and Exodus, but no other daemon that I know of.  
+
+Installation:
+
+[https://github.com/dashpay/dash/releases](https://github.com/dashpay/dash/releases)  
+
+Extract dashd, put it within PATH, and run it with the daemon parameter: `dashd -daemon`. It will create a background process and start downloading the blockchain.
+
+### Dogecoin ###
+*Recommended client:* Dogecoin  
+*Ports to open:* 22556  
+*Disk space requirements:* 30 GB  
+*Other client options:* -none-  
+
+Installation:
+
+[https://github.com/dogecoin/dogecoin/releases](https://github.com/dogecoin/dogecoin/releases)  
+
+Extract the files from the archive, put them in their appropriate folders, then run `doged -daemon`. It will create a background process and start downloading the blockchain.
+
+### Ethereum ###
+*Recommended client:* geth  
+*Ports to open:* 30303  
+*Disk space requirements:* 150 GB  
+*Other client options:* parity, cpp-ethereum  
+
+This guide is for Geth, because I'm more familiar with it, but from what I have heard, Parity is also a solid client.
+
+Installation:
+
+[https://geth.ethereum.org/downloads/](https://geth.ethereum.org/downloads/)  
+
+Extract geth, put it within PATH, and run it. Geth doesn't have a daemon mode, but you can run it in de background within screen like this `screen geth`, or using `geth &`, but this process will end once you exit the terminal. The proper way is to register it as a service.
+
+### Litecoin ###
+*Recommended client:* litecoin core  
+*Ports to open:* 9333  
+*Disk space requirements:* 15 GB  
+*Other client options:*  
+
+Installation:
+
+[https://litecoin.org/#download](https://litecoin.org/#download)  
+
+Extract litecoind, put it within PATH, and run it with the daemon parameter: `litecoind -daemon`. It will create a background process and start downloading the blockchain.
+
+### Monero ###
+*Recommended client:* monero  
+*Ports to open:* 18080  
+*Disk space requirements:* 40 GB  
+*Other client options:*  
+
+Installation:
+
+[http://monero.org/downloads/](http://monero.org/downloads/)  
+
+Extract monerod, put it within PATH, and run it with the daemon parameter: `monerod --detach`. It will create a background process and start downloading the blockchain.
+
+### Zcash ###
+*Recommended client:* zcash  
+*Ports to open:* 8233  
+*Disk space requirements:* 10 GB  
+*Other client options:*  
+
+Installation:
+
+[https://z.cash/download.html](https://z.cash/download.html)  
+
+Follow the instructions on the download page. Once you have zcashd installed, you can run it with the daemon parameter: `zcashd -daemon`. It will create a background process and start downloading the blockchain.
