@@ -25,6 +25,9 @@ A playlist of some practical Ethereum programming videos.
 [Ethereum Builders](https://www.youtube.com/channel/UCYlXQeVJ__t7T5kgHWhhiXQ)  
 Presentations and hangouts with developers working on the Ethereum platform.
 
+[Ethereum Smart Contract In Solidity](https://www.youtube.com/watch?v=4Taej55zNY4&list=PLUMwusiHZZhpf8ItZBkR95ekkMGNKvuNR) by "What The Func?"  
+A five part tutorial that will guide you through the features of Solidity, with practical examples of how to use them.
+
 Bitcoin and cryptocurrencies:
 -----------------------------
 
@@ -45,6 +48,9 @@ A playlist by CoinReel
 
 [Bitcoin Lectures](https://www.youtube.com/channel/UC5nVX9C2vM1dFg0BvatKEOg)  
 Bitcoin lectures from experts speaking at meetups and conferences (mostly in Switzerland).
+
+[Advanced Bitcoin Scripting -- Part 1: Transactions & Multisig](https://www.youtube.com/watch?v=8FeAXjkmDcQ) by Andreas Antonopoulos  
+An in-depth explanation of how Bitcoin scripts work
 
 Cryptography:
 -------------
