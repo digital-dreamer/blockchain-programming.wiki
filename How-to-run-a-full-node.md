@@ -10,6 +10,7 @@ How to run a full node
   * [Litecoin](#litecoin)
   * [Monero](#monero)
   * [Zcash](#zcash)
+* [Create a service](#create-a-service)
 
 
 Basic instructions
@@ -120,3 +121,43 @@ Installation:
 [https://z.cash/download.html](https://z.cash/download.html)  
 
 Follow the instructions on the download page. Once you have zcashd installed, you can run it with the daemon parameter: `zcashd -daemon`. It will create a background process and start downloading the blockchain.
+
+Create a service
+----------------
+
+The daemon you are running should be registered as a service. Not only will it be automatically started after a reboot, but the service will also make sure that if it ever crashes, it will be automatically restarted. This will make the node much more stable, while giving you the option to stop to restart it manually.
+
+With systemd, you can create a service by writing a service file and running `systemctl enable [filename]`.
+
+Some other useful commands:
+
+Let's say your service is `bitcoind.service`  
+`systemctl stop bitcoind` - stops the service now, but it will still run after the next reboot  
+`systemctl start bitcoind` - start a stopped service  
+`systemctl restart bitcoind` - restart a service  
+`systemctl disable bitcoind` - the service will not run after the next reboot  
+`systemctl reenable bitcoind` - reloads the service settings after you edit its file in /etc/systemd  
+
+Here is an example of what a service file for a bitcoin node may look like:
+
+```
+[Unit]
+Description=Bitcoin
+
+[Service]
+User=user
+Group=user
+ExecStart=/usr/bin/bitcoind
+ExecStop=/usr/bin/pkill bitcoind
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+```
+
+**IMPORTANT:** Never use the -daemon or --detach flag when running the node from systemd, otherwise the service will fail to start. Systemd needs to see the process running. Daemon mode will end it immediately and try to launch a background process, and the service start will always fail because of it.
+
+Also, all paths need to be absolute. Even when the bitcoind binary is within your path and you can launch it just by typing `bitcoind` in the terminal, the service file still needs the full path of /usr/bin/bitcoind.
+
+The user and group in the service file should match a user on your server. This is where the blockchain data will be stored. If your user name is john, the blockchain for Bitcoin will be stored in /home/john/.bitcoin by default.
