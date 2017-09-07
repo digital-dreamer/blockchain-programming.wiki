@@ -26,17 +26,24 @@ Whitepapers and theory behind decentralized systems
 [Notes on Scalable Blockchain Protocols](https://github.com/vbuterin/scalability_paper/raw/master/scalability.pdf) by Vitalik Buterin  
 Vitalik Buterin has also written a series of technical articles on the [Ethereum blog](https://blog.ethereum.org/author/vitalik-buterin/)  
 [IBM adept whitepaper](https://www.evernote.com/shard/s15/sh/a0b8847e-0cd7-4748-8b4d-396c39558c35/200022bfb620e02d/res/25644d6d-dea7-4042-beac-42749699c048/IBM%20ADEPT%20Practictioner%20Perspective%20-%20Pre%20Publication%20Draft%20-%207%20Jan%202015.pdf) early release  
+[Plasma: Scalable Autonomous Smart Contracts](http://plasma.io/plasma.pdf) by Joseph Poon and Vitalik Buterin  
+
+### Other platforms ###
+[NXT Whitepaper](https://wiki.nxtcrypto.org/wiki/Whitepaper:Nxt)  
+[Factom - Business Processes Secured by Immutable Audit Trails on the Blockchain](https://github.com/FactomProject/FactomDocs/blob/master/Factom_Whitepaper.pdf?raw=true)  
+[Steem: An incentivized, blockchain-based, public content platform.](https://steem.io/SteemWhitePaper.pdf)  
+[The tangle](https://iota.org/IOTA_Whitepaper.pdf) by Serguei Popov  
+[Stratis Whitepaper](https://stratisplatform.com/files/Stratis_Whitepaper.pdf) by Chris Trew, Guy Brandon and Nicolas Dorier  
 
 ### DApps, DAOs and Smart contracts ###
 [Decentralized autonomous organization to automate governance](https://download.slock.it/public/DAO/WhitePaper.pdf) by Christoph Jentzsch (slock.it)  
 [Decentralized value distribution system for blockchain based applications](http://backfeed.cc/assets/docs/TechnicalSummary.pdf) by BackFeed  
 [An economic system for blockchain based applications](http://backfeed.cc/assets/docs/BackfeedEconomicModel.pdf) by BackFeed  
-[Augur: a Decentralized, Open-Source Platform for Prediction Markets](http://augur.link/augur.pdf) by Dr. Jack Peterson and Joseph Krug  
-[Digix’s whitepaper:The Gold Standard in Crypto Assets](https://www.weusecoins.com/assets/pdf/library/Digix%20Whitepaper%20-%20The%20Gold%20Standard%20in%20Crypto%20Assets.pdf) by Anthony C. Eufemio, Kai C. Chng and Shaun Djie
+[Digix’s whitepaper:The Gold Standard in Crypto Assets](https://www.weusecoins.com/assets/pdf/library/Digix%20Whitepaper%20-%20The%20Gold%20Standard%20in%20Crypto%20Assets.pdf) by Anthony C. Eufemio, Kai C. Chng and Shaun Djie  
 
-### Other platforms ###
-[NXT Whitepaper](https://wiki.nxtcrypto.org/wiki/Whitepaper:Nxt)  
-[Factom - Business Processes Secured by Immutable Audit Trails on the Blockchain](https://github.com/FactomProject/FactomDocs/blob/master/Factom_Whitepaper.pdf?raw=true)  
+### Prediction markets ###
+[Augur: a Decentralized, Open-Source Platform for Prediction Markets](http://augur.link/augur.pdf) by Dr. Jack Peterson and Joseph Krug  
+[Gnosis whitepaper](https://gnosis.pm/resources/default/pdf/gnosis_whitepaper.pdf)  
 
 ### Decentralized storage ###
 [IPFS - Content Addressed, Versioned, P2P File System](https://github.com/ipfs/papers/raw/master/ipfs-cap2pfs/ipfs-p2p-file-system.pdf) by Juan Benet  
@@ -45,10 +52,19 @@ Vitalik Buterin has also written a series of technical articles on the [Ethereum
 [Filecoin - A Cryptocurrency Operated File Storage Network](http://filecoin.io/filecoin.pdf)  
 [Democratizing Content Publication with Coral](http://www.coralcdn.org/docs/coral-nsdi04.pdf) by Michael J. Freedman, Eric Freudenthal, and David Mazières  
 [Escaping the Evils of Centralized Control with self-certifying pathnames](http://www.scs.stanford.edu/~dm/home/papers/mazieres:escape.ps.gz) by David Mazières and M. Frans Kaashock  
+[Sia: Simple Decentralized Storage](http://www.sia.tech/whitepaper.pdf) by David Vorick and Luke Champine  
+
+### Decentralized computing ###
+[TrueBit - A scalable verification solution for blockchains](https://people.cs.uchicago.edu/~teutsch/papers/truebit.pdf) by Jason Teutsch and Christian Reitwießner  
+[Golem whitepaper](https://golem.network/doc/Golemwhitepaper.pdf)  
+
+### Privacy ###
+[CryptoNote v 2.0](https://cryptonote.org/whitepaper.pdf) by Nicolas van Saberhagen  
+[Zcash Protocol Specification](https://github.com/zcash/zips/raw/master/protocol/protocol.pdf) by Daira Hopwood, Sean Bowe, Taylor Hornby and Nathan Wilcox  
+[Zerocash: Decentralized Anonymous Payments from Bitcoin](http://zerocash-project.org/media/pdf/zerocash-extended-20140518.pdf) by Eli Ben-Sasson et al.  
 
 ### P2P Networking ###
 [Kademlia: A Peer-to-peer Information System Based on the XOR Metric](http://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf) by Petar Maymounkov and David Mazieres  
 
 ### Journals ###
-
-[Ledger Journal](http://ledgerjournal.org) - a peer-reviewed journal focused on cryptocurrency and blockchain technology. It is an open access journal, all content will be freely available under a Creative Commons license. It was launched in September 2015, and is now inviting authors to submit original research to be published in the first issue.
+[Ledger Journal](http://ledgerjournal.org) - a peer-reviewed journal focused on cryptocurrency and blockchain technology. It is an open access journal, all content is available under a Creative Commons license.
