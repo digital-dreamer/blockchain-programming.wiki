@@ -37,7 +37,7 @@ Bitcoin
 
 ### Quick reference: ###
 
-[JsonRPC API Calls](https://en.bitcoin.it/wiki/Original_Bitcoin_client/API_Calls_list)  
+[JSON RPC API Calls](https://en.bitcoin.it/wiki/Original_Bitcoin_client/API_Calls_list)  
 [Script Opcodes](https://en.bitcoin.it/wiki/Script)  
 [Bitcoin Developer Reference](https://bitcoin.org/en/developer-reference)  
 
@@ -189,7 +189,7 @@ For more information, see the [Ethereum Homestead Documentation](http://www.ethd
 
 ### Online tools: ###
 
-[Network Status](https://stats.ethdev.com) - a rich, real-time visualization of frontier network statistics  
+[Network Status](https://ethstats.net/) - a rich, real-time visualization of Ethereum network statistics  
 [EtherScan](https://etherscan.io/) - blockchain explorer  
 [EtherChain](https://etherchain.org/) - another blockchain expolerer  
 [EtherCamp](http://frontier.ether.camp/) - advanced blockchain explorer, lets you see the inner workings of the decentralized virtual machine  
