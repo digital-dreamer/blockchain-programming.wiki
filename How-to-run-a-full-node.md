@@ -106,9 +106,13 @@ Extract litecoind, put it within PATH, and run it with the daemon parameter: `li
 
 Installation:
 
-[http://monero.org/downloads/](http://monero.org/downloads/)  
+[https://getmonero.org/downloads/](https://getmonero.org/downloads/) - choose "command-line tools only".  
 
 Extract monerod, put it within PATH, and run it with the daemon parameter: `monerod --detach`. It will create a background process and start downloading the blockchain.
+
+Note if you want to use the RPC functions: Monero's RPC works differently from other cryptocurrencies mentioned here. The monerod daemon only has a few basic RPC calls, and all the wallet functions (watching incoming transactions, sending money, etc) are in a separate client named monero-wallet-rpc, which is also a part of the command line tools archive linked above. Monero-wallet-rpc connects to a locally running insance of monerod and offers another JSON RPC with all the wallet functions. See the difference between RPC calls of [monerod](https://getmonero.org/resources/developer-guides/daemon-rpc.html) and [monero-wallet-rpc](https://getmonero.org/resources/developer-guides/wallet-rpc.html).
+
+Also, when you enable RPC in monerod, it won't run as a normal sytemd service (as described below in [Create a service](#create-a-service)). It will end as soon as it is started, even when you run it without --detach, the JSON RPC activation somehow breaks it. To solve this, set `Type=forking` in the service, [details here](https://unix.stackexchange.com/questions/125714/forking-in-a-systemd-script), and give the monerod command the `--detach` flag. Systemd won't discard it as a failed launch even when the daemon forks off and the main process ends.
 
 ### Zcash ###
 *Recommended client:* zcash  
