@@ -5,6 +5,7 @@ How to run a full node
 * [Currencies](#currencies)
   * [Bitcoin](#bitcoin)
   * [Dash](#dash)
+  * [Decred](#decred)
   * [Dogecoin](#dogecoin)
   * [Ethereum](#ethereum)
   * [Litecoin](#litecoin)
@@ -60,6 +61,18 @@ Installation:
 
 Extract dashd, put it within PATH, and run it with the daemon parameter: `dashd -daemon`. It will create a background process and start downloading the blockchain.
 
+### Decred ###
+*Recommended client:* Decred  
+*Port to open:* 9108  
+*Disk space requirements:* 5 GB  
+*Other client options:* -none-  
+
+Installation:
+
+[https://github.com/decred/decred-release/releases](https://github.com/decred/decred-release/releases)  
+
+Download and run the installer, then start dcrd - it doesn't have a daemon mode, but you can run it in the background using `screen dcrd` or `dcrd &`. It will create a background process and start downloading the blockchain.
+
 ### Dogecoin ###
 *Recommended client:* Dogecoin  
 *Port to open:* 22556  
@@ -84,7 +97,7 @@ Installation:
 
 [https://geth.ethereum.org/downloads/](https://geth.ethereum.org/downloads/)  
 
-Extract geth, put it within PATH, and run it. Geth doesn't have a daemon mode, but you can run it in de background within screen like this `screen geth`, or using `geth &`, but this process will end once you exit the terminal. The proper way is to register it as a service.
+Extract geth, put it within PATH, and run it. Geth doesn't have a daemon mode, but you can run it in the background within screen like this `screen geth`, or using `geth &`, but this process will end once you exit the terminal. The proper way is to register it as a service.
 
 ### Litecoin ###
 *Recommended client:* litecoin core  
@@ -110,7 +123,7 @@ Installation:
 
 Extract monerod, put it within PATH, and run it with the daemon parameter: `monerod --detach`. It will create a background process and start downloading the blockchain.
 
-Note if you want to use the RPC functions: Monero's RPC works differently from other cryptocurrencies mentioned here. The monerod daemon only has a few basic RPC calls, and all the wallet functions (watching incoming transactions, sending money, etc) are in a separate client named monero-wallet-rpc, which is also a part of the command line tools archive linked above. Monero-wallet-rpc connects to a locally running insance of monerod and offers another JSON RPC with all the wallet functions. See the difference between RPC calls of [monerod](https://getmonero.org/resources/developer-guides/daemon-rpc.html) and [monero-wallet-rpc](https://getmonero.org/resources/developer-guides/wallet-rpc.html).
+Note if you want to use the RPC functions: Monero's RPC works differently from other cryptocurrencies mentioned here. The monerod daemon only has a few basic RPC calls, and all the wallet functions (watching incoming transactions, sending money, etc) are in a separate client named monero-wallet-rpc, which is also a part of the command line tools archive linked above. Monero-wallet-rpc connects to a locally running instance of monerod and offers another JSON RPC with all the wallet functions. See the difference between RPC calls of [monerod](https://getmonero.org/resources/developer-guides/daemon-rpc.html) and [monero-wallet-rpc](https://getmonero.org/resources/developer-guides/wallet-rpc.html).
 
 Also, when you enable RPC in monerod, it won't run as a normal sytemd service (as described below in [Create a service](#create-a-service)). It will end as soon as it is started, even when you run it without --detach, the JSON RPC activation somehow breaks it. To solve this, set `Type=forking` in the service, [details here](https://unix.stackexchange.com/questions/125714/forking-in-a-systemd-script), and give the monerod command the `--detach` flag. Systemd won't discard it as a failed launch even when the daemon forks off and the main process ends.
 
