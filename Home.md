@@ -12,7 +12,8 @@ Blockchain programming resources
 [Science](https://github.com/digital-dreamer/blockchain-programming/wiki/Science)  
 [Forums and online communities](https://github.com/digital-dreamer/blockchain-programming/wiki/Forums-and-online-communities)  
 [Local communities](https://github.com/digital-dreamer/blockchain-programming/wiki/Local-communities)  
-[How to join a project](https://github.com/digital-dreamer/blockchain-programming/wiki/How-to-join-a-project)
+[How to join a project](https://github.com/digital-dreamer/blockchain-programming/wiki/How-to-join-a-project)  
+[How to run a full node](https://github.com/digital-dreamer/blockchain-programming/wiki/How-to-run-a-full-node)
 
 Contributions are welcome - if you know something that belongs here, feel free to add it. Please try to respect the overall structure of the documents when you edit them.
 
