@@ -34,6 +34,8 @@ Each node needs a port to connect to the P2P network. I listed the port number f
 
 There is also a recommended client (the official, most stable one that can run in daemon mode), plus some other options. You should keep your client up to date. New versions may be released because of bugs, attack on the system or consensus rule changes.
 
+To put a binary within PATH means to copy it to some folder that is searched for executable files when you type its name in the console, such as `/usr/bin`. To see which folders are in your PATH, use `echo $PATH`.
+
 Currencies
 ----------
 
@@ -48,7 +50,7 @@ Installation:
 
 [https://bitcoin.org/en/download](https://bitcoin.org/en/download)  
 
-Extract bitcoind, put it within PATH, and run it with the daemon parameter: `bitcoind -daemon`. It will create a background process and start downloading the blockchain.
+Extract the files from the archive, put them in their appropriate folders, and run bitcoind with the daemon parameter: `bitcoind -daemon`. It will create a background process and start downloading the blockchain.
 
 ### Dash ###
 *Recommended client:* Dash Core  
@@ -110,7 +112,7 @@ Installation:
 
 [https://litecoin.org/#download](https://litecoin.org/#download)  
 
-Extract litecoind, put it within PATH, and run it with the daemon parameter: `litecoind -daemon`. It will create a background process and start downloading the blockchain.
+Extract the files from the archive, put them in their appropriate folders, and run litecoind with the daemon parameter: `litecoind -daemon`. It will create a background process and start downloading the blockchain.
 
 ### Monero ###
 *Recommended client:* monero  
