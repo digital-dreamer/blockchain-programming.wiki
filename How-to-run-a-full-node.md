@@ -133,7 +133,7 @@ Also, when you enable RPC in monerod, it won't run as a normal sytemd service (a
 ### Siacoin ###
 *Recommended client:* Sia Daemon  
 *Ports to open:* 9981, 9982  
-*Disk space requirements:*  
+*Disk space requirements:* 10 GB  
 *Other client options:* none  
 
 Installation:
