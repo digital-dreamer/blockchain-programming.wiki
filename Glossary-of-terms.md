@@ -115,3 +115,8 @@ Selfish mining - when a miner doesn't send blocks he finds to the pool he is min
 [Block explorer](https://en.bitcoin.it/wiki/Block_chain_browser) - a web application that lets you browse the blockchain data  
 [Faucet](https://en.bitcoin.it/wiki/Bitcoin_faucet) - a web service that distributes cryptocurrency for free for testing purposes  
 [QR code](https://en.wikipedia.org/wiki/QR_code) - a 2D barcode image that can be scanned using a smartphone camera, used for easy payments  
+
+### Links to other dictionaries
+[Decryptionary](https://decryptionary.com/dictionary/) - definitions of words and phrases related to cryptocurrency  
+[Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page)  
+[Ethereum Wiki](https://github.com/ethereum/wiki/wiki)  
