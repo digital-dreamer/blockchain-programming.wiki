@@ -13,7 +13,7 @@ How to run a full node
   * [Siacoin](#siacoin)
   * [Zcash](#zcash)
 * [Create a service](#create-a-service)
-
+* [Automatic updates on Ubuntu](#automatic-updates-on-ubuntu)
 
 Basic instructions
 ------------------
@@ -48,7 +48,16 @@ Currencies
 
 Installation:
 
-[https://bitcoin.org/en/download](https://bitcoin.org/en/download)  
+If you are using Ubuntu, you can install Bitcoin from a the official PPA. This will keep it up to date as new versions of the client are released. For details, see [Automatic updates on Ubuntu](#automatic-updates-on-ubuntu).
+
+Installing from PPA:
+```
+sudo add-apt-repository ppa:bitcoin/bitcoin
+sudo apt-get update
+sudo apt-get install bitcoind
+```
+
+If your linux distro doesn't support PPA, you can still download and install the binaries manually from [https://bitcoin.org/en/download](https://bitcoin.org/en/download)  
 
 Extract the files from the archive, put them in their appropriate folders, and run bitcoind with the daemon parameter: `bitcoind -daemon`. It will create a background process and start downloading the blockchain.
 
@@ -98,6 +107,17 @@ This guide is for Geth, because I'm more familiar with it, but from what I have 
 
 Installation:
 
+If you are using Ubuntu, you can install Ethereum from a the official PPA. This will keep it up to date as new versions of the client are released. For details, see [Automatic updates on Ubuntu](#automatic-updates-on-ubuntu).
+
+Installing from PPA:
+```
+sudo apt-get install software-properties-common
+sudo add-apt-repository -y ppa:ethereum/ethereum
+sudo apt-get update
+sudo apt-get install ethereum
+```
+
+If your linux distro doesn't support PPA, you can still download and install the binaries manually from 
 [https://geth.ethereum.org/downloads/](https://geth.ethereum.org/downloads/)  
 
 Extract geth, put it within PATH, and run it. Geth doesn't have a daemon mode, but you can run it in the background within screen like this `screen geth`, or using `geth &`, but a process started with `&` will end once you exit the terminal. The proper way is to register it as a service.
@@ -195,3 +215,14 @@ WantedBy=multi-user.target
 Also, all paths need to be absolute. Even when the bitcoind binary is within your path and you can launch it just by typing `bitcoind` in the terminal, the service file still needs the full path of /usr/bin/bitcoind.
 
 The user and group in the service file should match a user on your server. This is where the blockchain data will be stored. If your user name is john, the blockchain for Bitcoin will be stored in /home/john/.bitcoin by default.
+
+Automatic updates on Ubuntu
+---------------------------
+
+Keeping the daemon up to date is important. If you don't update after a security issue is patched, your node will still be vulnerable. If you don't update after a hard fork, your node will stop following the blockchain. Updating the daemon can be automated. Ubuntu (and Debian) implements this via Personal Package Archives, abbreviated PPA.
+
+The authors of the cryptocurrency sometimes host an external repository that you can add to your OS. When your installed packages are upgraded, this repository is also checked for the latest version of the cryptocurrency daemon, which is then automatically installed.
+
+For Bitcoin the PPA command for adding the official repository is `sudo add-apt-repository ppa:bitcoin/bitcoin`. Others are mentioned on this page in installation instructions for the individual coins.
+
+You should also install the `unatended-upgrades` package on your Ubuntu server. It will periodically check the repositories, including the PPA, for new versions ot he packages. Which makes the process truly automated. See the [guide to automatic updates on Ubuntu](https://help.ubuntu.com/lts/serverguide/automatic-updates.html).
