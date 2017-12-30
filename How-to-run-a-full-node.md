@@ -174,7 +174,9 @@ Installation:
 
 [https://z.cash/download.html](https://z.cash/download.html)  
 
-Follow the instructions on the download page. Once you have zcashd installed, you can run it with the daemon parameter: `zcashd -daemon`. It will create a background process and start downloading the blockchain.
+Follow the instructions on the download page. It is important to run the `zcash-fetch-params` binary before you start zcashd. It will download some parameters needed to verify shielded (anonymous) transactions. Running this binary is an extra installation step. The parameters it downloads will be stored permanently, so there is no need to run it again.
+
+Once you have zcashd installed and parameters configured, you can run it with the daemon parameter: `zcashd -daemon`. It will create a background process and start downloading the blockchain.
 
 Create a service
 ----------------
