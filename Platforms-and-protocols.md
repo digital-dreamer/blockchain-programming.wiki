@@ -217,20 +217,25 @@ For more information, see the [Ethereum Homestead Documentation](http://www.ethd
 
 ### Frameworks and libraries: ###
 
-[Embark](https://iurimatias.github.io/embark-framework/) - Framework for Ethereum DApps ([source code](https://github.com/iurimatias/embark-framework))  
-[Truffle](https://github.com/ConsenSys/truffle) - A development framework for Ethereum  
-[Dapple](https://github.com/nexusdev/dapple) - solidity develoment tool set  
+[Truffle](http://truffleframework.com/) - A development framework for Ethereum ([source code](https://github.com/trufflesuite/truffle))  
+[Embark](https://iurimatias.github.io/embark-framework/) - another framework ([source code](https://github.com/iurimatias/embark-framework))  
+[Dapple](https://github.com/nexusdev/dapple) - solidity development tool set  
 [Spore](https://github.com/mhhf/spore) - A package manager for DApps based on IPFS  
 
-### Online tools: ###
+### Smart contract development tools: ###
+[Remix](http://remix.ethereum.org) - web-based solidity IDE, with integrated JS VM for easy debugging  
+[TestRPC](https://www.npmjs.com/package/ethereumjs-testrpc) - a mock RPC that simulates the blockchain for local development and testing  
+[MetaMask](https://metamask.io/) - Chrome extension that lets you connect Remix to real ethereum testnet, or a local TestRPC instance. It can also be used for debugging DAPP UIs built with Web3.  
+[Blockchain explorer for the Ropsten testnet](https://ropsten.etherscan.io/) on Etherscan  
+[Ropsten testnet faucet](https://faucet.metamask.io/) by MetaMask  
+
+### Other online tools: ###
 
 [Network Status](https://ethstats.net/) - a rich, real-time visualization of Ethereum network statistics  
 [EtherScan](https://etherscan.io/) - blockchain explorer  
 [EtherChain](https://etherchain.org/) - another blockchain expolerer  
-[EtherCamp](http://frontier.ether.camp/) - advanced blockchain explorer, lets you see the inner workings of the decentralized virtual machine  
 [Browser-solidity](https://chriseth.github.io/browser-solidity/) - Solidity realtime compiler and runtime ([source code](https://github.com/chriseth/browser-solidity))  
-[EtherParty](http://etherparty.io/) - an online platform simplifying DApp development for non-technical people with no programming skills. It will contain an easy to use drag-and-drop visual editor and a set of pre-built contracts to pick and modify (coming soon, currently in Beta).  
-[Remix](http://remix.ethereum.org) - web-based solidity IDE  
+[EtherParty](https://etherparty.com/) - an online platform simplifying DApp development for non-technical people with no programming skills. It will contain an easy to use drag-and-drop visual editor and a set of pre-built contracts to pick and modify (coming soon, currently in Beta).  
 
 Eris Industries
 ---------------
