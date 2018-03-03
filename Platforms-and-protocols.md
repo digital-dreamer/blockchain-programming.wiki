@@ -4,6 +4,7 @@ Platforms and protocols
 Index:
 
 [Bitcoin](#bitcoin)  
+[Bitcoin Lightning Network](#bitcoin-lightning-network)  
 [Bitmessage](#bitmessage)  
 [BitShares](#bitshares)  
 [Counterparty](#counterparty)  
@@ -47,6 +48,40 @@ Bitcoin
 [Bitcoin Wiki](https://en.bitcoin.it/)  
 [Bitcoin SubReddit](https://www.reddit.com/r/bitcoin)  
 [Hashmal](https://github.com/kefkius/hashmal) - Open source IDE for Bitcoin transaction scripts (experimental software).  
+
+
+Bitcoin Lightning Network
+-------------------------
+
+A trustless second-layer scalability solution for Bitcoin payments. It works by routing them though a network of micropayment channels, which makes Bitcoin transactions instant, irreversible and more private, with near zero fees.
+
+Lightning network is not an application or a library, it's a protocol specification, like HTTP. The most popular implementation of the protocol is the [lightning network daemon (LND)](https://github.com/lightningnetwork/lnd) written in Go, but there are [other implementations](https://github.com/bcongdon/awesome-lightning-network#implementations) as well. It is being integrated into various Bitcoin wallets.
+
+### How to get started: ###
+
+If you want to set up your own lightning node, [here is a step by step tutorial](http://lightning.community/lnd/faucet/2017/01/19/lightning-network-faucet/) on how to do it on the Bitcoin testnet with btcd, lnd, and the testnet faucet. [Here are some other tutorials](https://github.com/bcongdon/awesome-lightning-network#tutorials), including the use of lnd's RPC API in your applications.
+
+### Where to ask questions: ###
+
+[Lightning community slack channel](https://lightningcommunity.slack.com/join/shared_invite/enQtMjk0OTYxNzI4NzExLTFhZDA5YTYxZDU2YWQyOTQzN2ZkMzk3ZGUwNGM0NjE2NzQyNjAyZTkwOTFkZjJmMmMyNzlmNmE5YTRmMGFhM2Q)  
+
+### Quick reference: ###
+
+[CLI command / RPC API reference](http://api.lightning.community)  
+
+### Resources: ###
+
+[Awesome Lightning Network](https://github.com/bcongdon/awesome-lightning-network) - links to applications, libraries, specifications, tutorials and other resources  
+[LND Github repository](https://github.com/lightningnetwork/lnd)  
+[Hompeage](http://lightning.network) - contains video presentations, the whitepaper and other documents  
+[Lightning Labs Twitter channel](https://twitter.com/lightning)  
+[Lightning Community blog](http://lightning.community/)  
+[Lightning Labs blog](https://blog.lightning.engineering/)  
+
+### Online tools: ###
+
+[Bitcoin testnet faucet lightning network](https://faucet.lightning.community/)  
+[Testnet lightning network channel explorer](https://explorer.acinq.co/#/)  
 
 
 Bitmessage
