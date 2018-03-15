@@ -7,6 +7,7 @@ Index:
 [Bitcoin Lightning Network](#bitcoin-lightning-network)  
 [Bitmessage](#bitmessage)  
 [BitShares](#bitshares)  
+[Corda](#corda)  
 [Counterparty](#counterparty)  
 [Ethereum](#ethereum)  
 [Eris Industries](#eris-industries)  
@@ -140,6 +141,35 @@ A peer to peer polymorphic digital asset exchange.
 [BitShares Newsletter](https://bitshares.org/newsletter/)  
 [BitShares TV](http://bitshares.tv/) - BitShares news and information video channel  
 [AboutBTS](http://www.aboutbts.com/) - latest news on BitShares  
+
+
+Corda
+-----
+
+An open-source blockchain project, designed for business, that allows you to build interoperable blockchain networks that transact in strict privacy.
+
+### How to get started: ###
+
+Either download the [DemoBench](https://www.corda.net/downloads/) or follow the [Quickstart Guide](https://docs.corda.net/quickstart-index.html) to quickly spin up a network of nodes.
+
+Then familiarise yourself with the [Key Concepts](https://docs.corda.net/key-concepts.html) and write your own CorDapp by following our [Hello, World! tutorial](https://docs.corda.net/hello-world-introduction.html).
+
+### Where to ask questions: ###
+
+[cordaledger Slack team](http://slack.corda.net/)  
+[Stack Overflow](https://stackoverflow.com/questions/tagged/corda)
+
+### Quick reference: ###
+
+[Corda Key Concepts](https://docs.corda.net/key-concepts.html)  
+[Corda API](https://docs.corda.net/corda-api.html)
+
+### Resources: ###
+
+[Official documentation](https://docs.corda.net/)  
+[Sample applications](https://www.corda.net/samples/)  
+[GitHub organisation](https://github.com/corda/)  
+[Project homepage](https://www.corda.net/)
 
 
 Counterparty
