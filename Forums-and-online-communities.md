@@ -11,6 +11,7 @@ Some projects run their own forums or messaging boards:
 [Ethereum Forum](https://forum.ethereum.org/)  
 [Bitmessage Forum](https://bitmessage.org/forum/index.php?board=1.0)  
 [BitShares Forum](https://bitsharestalk.org/)  
+[Corda Forum](https://slack.corda.net/)  
 [Counterparty Forum](https://counterpm.org/)  
 [Safex Forum](https://safe.exchange/)  
 [SAFE Network Forum](https://forum.safenetwork.io/)  
