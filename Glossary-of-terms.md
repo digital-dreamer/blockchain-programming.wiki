@@ -110,7 +110,7 @@ Selfish mining - when a miner doesn't send blocks he finds to the pool he is min
 [Hodl](https://www.reddit.com/r/Bitcoin/comments/2b8t78/whats_hodl/) - to hold BTC (or other cryptocurrency) without selling it, the oposite of speculation. The word originated from a [typo on BitcoinTalk.org](https://bitcointalk.org/index.php?topic=375643.0) in late 2013.  
 [Goxing](https://en.wikipedia.org/wiki/Mt._Gox) - failure of a centralised exchange, stealing or losing their client's BTC (named after the infamous Mt. Gox)  
 [Bitcoin maximalism](https://blog.ethereum.org/2014/11/20/bitcoin-maximalism-currency-platform-network-effects/) - the opinion that no cryptocurrencies other than BTC should exist, and all new functions (smart contracts, anonymity) should only be built on top of it to prevent dividing the network effect. This position is often criticised on Ethereum forums.  
-Because of the media attention, cryptocurrencies made their way into the pop culture. Here is an example - a playlist of [Bitcoin and Blockchain related songs](https://www.youtube.com/watch?v=XEBWtbhq0Ts&index=1&list=RDMMeqxNbGvNamY) on YouTube.
+Because of the media attention, cryptocurrencies made their way into the pop culture. Here is an example - a playlist of [Bitcoin and Blockchain related songs](https://www.youtube.com/playlist?list=PLRpfyk85ujK0jQg6O3FiyO001O2VACbqr) on YouTube.
 
 ### Other
 [Block explorer](https://en.bitcoin.it/wiki/Block_chain_browser) - a web application that lets you browse the blockchain data  
