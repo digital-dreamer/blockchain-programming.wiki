@@ -8,7 +8,8 @@ Project forums
 
 Some projects run their own forums or messaging boards:
 
-[Blockchain Forums](https://blockchainforums.info)
+[Meta Blockchain Forum](https://blockchainforums.info)
+
 [Ethereum Forum](https://forum.ethereum.org/)  
 [Bitmessage Forum](https://bitmessage.org/forum/index.php?board=1.0)  
 [BitShares Forum](https://bitsharestalk.org/)  
