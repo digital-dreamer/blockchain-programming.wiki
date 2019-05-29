@@ -2,11 +2,11 @@ Glossary of terms
 =================
 
 ### Blockchain
-[Genesis block](https://en.bitcoin.it/wiki/Genesis_block) - the first block in the blockchain  
+[Genesis block](https://www.binance.vision/glossary/genesis-block) - the first block in the blockchain  
 [Coinbase transaction](https://en.bitcoin.it/wiki/Coinbase_transaction) - a transaction that creates new coins as a reward for a miner who found a block  
 Block height - number of blocks in the currently longest chain  
 Verification time - average time between blocks  
-[Full node](https://en.bitcoin.it/wiki/Full_node) - a node that has a complete copy of the blockchain  
+[Full node](https://www.binance.vision/glossary/full-node) - a node that has a complete copy of the blockchain  
 [Orphan](https://en.bitcoin.it/wiki/Orphan_Block) - an abandoned block that is not part of the best / longest chain  
 [Uncle](https://forum.ethereum.org/discussion/2262/eli5-whats-an-uncle-in-ethereum-mining) - a second, less rewarded parent of a block. Used to prevent orphan blocks in blockchains with fast verification times.  
 [Merkle tree](https://en.wikipedia.org/wiki/Merkle_tree) - a tree data structure where parent nodes contain hashes of child nodes  
@@ -21,19 +21,19 @@ Appcoin - a cryptographic token used to pay for a specific service. Example: Nam
 Cross-chain - exchanging value between different blockchains  
 
 ### Mining / Consensus
-[Proof of Work](https://en.wikipedia.org/wiki/Proof-of-work_system) - next block is mined (created) by the node that can solve a cryptographic puzzle (based on computing power)  
-[Proof of Stake](https://en.wikipedia.org/wiki/Proof-of-stake) - next block is forged (created) by some of the users with high stake in the network (based of amount of coins owned)  
+[Proof of Work](https://www.binance.vision/blockchain/proof-of-work-explained) - next block is mined (created) by the node that can solve a cryptographic puzzle (based on computing power)  
+[Proof of Stake](https://www.binance.vision/blockchain/proof-of-stake-explained) - next block is forged (created) by some of the users with high stake in the network (based of amount of coins owned)  
 [Hashrate](https://en.bitcoin.it/wiki/Hashrate) - computing power, in number of hashes computed per second  
 [Mining pool](https://en.bitcoin.it/wiki/Mining_Pool) - a group of miners who mine together and share the profits according to the hashrate each member provides  
 [Merged mining](http://bitcoin.stackexchange.com/questions/273/how-does-merged-mining-work) - a technique used to secure a blockchain with the hashrate of another, stronger blockchain  
 Shares - mined blocks that don't satisfy the full difficulty requirement, shown to the pool as a proof that you are mining  
-[ASIC](https://en.bitcoin.it/wiki/ASIC) - application specific integrated circuit - a chip that does only one algorithm (such as Bitcoin hashing) very efficiently  
-ASIC resistant algorithm - a mining algorithms designed to be hard to implement on ASICs (usually by focusing on RAM instead of computation) to prevent centralization of mining  
+[ASIC](https://www.binance.vision/glossary/application-specific-integrated-circuit) - application specific integrated circuit - a chip that does only one algorithm (such as Bitcoin hashing) very efficiently  
+[ASIC resistant algorithm](https://www.binance.vision/glossary/asic-resistant) - a mining algorithms designed to be hard to implement on ASICs (usually by focusing on RAM instead of computation) to prevent centralization of mining  
 [Softfork](https://en.bitcoin.it/wiki/Softfork) - a change in protocol that that is backward-compatible  
 [Hardfork](https://en.bitcoin.it/wiki/Hardfork) - a change in protocol that makes previously invalid transactions valid, and therefore requires all users to upgrade  
 
 ### Scalability
-[Segregated Witness (SegWit)](https://bitcoincore.org/en/2016/01/26/segwit-benefits/) - Bitcoin protocol improvement that stores signature data separately, supporting more transactions per block  
+[Segregated Witness (SegWit)](https://www.binance.vision/glossary/segregated-witness) - Bitcoin protocol improvement that stores signature data separately, supporting more transactions per block  
 [Pruning](https://news.bitcoin.com/pros-and-cons-on-bitcoin-block-pruning/) - deleting older blocks from the local node to limit disc space required to store the blockchain  
 [Payment channel](https://en.bitcoin.it/wiki/Payment_channels) / State channel - a contract between two parties, whose state can be rapidly updated outside the blockchain for quick and free transactions. The state can be settled on the blockchain at any time.  
 [Lightning network](https://lightning.network/) - Bitcoin scaling proposal, a network of payment channels allowing multiple hops  
