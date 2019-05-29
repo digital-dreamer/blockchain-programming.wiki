@@ -121,3 +121,4 @@ Because of the media attention, cryptocurrencies made their way into the pop cul
 [Decryptionary](https://decryptionary.com/dictionary/) - definitions of words and phrases related to cryptocurrency  
 [Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page)  
 [Ethereum Wiki](https://github.com/ethereum/wiki/wiki)  
+[Binance Academy](https://www.binance.vision/glossary)
